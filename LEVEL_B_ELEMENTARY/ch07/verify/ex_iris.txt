@@ -1,0 +1,5 @@
+petals softmax     accuracy 0.960  log loss 0.171
+petals one-vs-rest accuracy 0.947  log loss 0.351
+all 4  softmax     accuracy 0.960  log loss 0.155
+all 4  one-vs-rest accuracy 0.933  log loss 0.305
+flower 71 petals [4.8 1.8] P = [[0.001 0.38  0.619]]

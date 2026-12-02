@@ -1,0 +1,77 @@
+==== 10-1 breast cancer
+n 569 nk (malignant, benign) [212 357]
+s0 0.8644 m [0.0544 0.0323]
+mean radius              mal   0.947 ben  -0.563 s 0.685 d  11.242 -11.242
+mean texture             mal   0.539 ben  -0.320 s 0.911 d   5.577  -5.577
+mean smoothness          mal   0.465 ben  -0.276 s 0.935 d   4.753  -4.753
+mean fractal dimension   mal  -0.017 ben   0.010 s 1.002 d  -0.164   0.164
+texture error            mal  -0.011 ben   0.006 s 1.002 d  -0.106   0.106
+smoothness error         mal  -0.087 ben   0.052 s 1.000 d  -0.858   0.858
+worst perimeter          mal   1.016 ben  -0.603 s 0.623 d  12.553 -12.553
+worst concave points     mal   1.030 ben  -0.612 s 0.610 d  12.842 -12.842
+d check True
+ratio d_mal/d_ben [-1. -1. -1.] predicted -(n_b m_b)/(n_m m_m) -1.0
+  Delta None: kept 30 cv acc 0.931
+  Delta 2: kept 25 cv acc 0.935
+  Delta 4: kept 23 cv acc 0.940
+  Delta 6: kept 16 cv acc 0.937
+  Delta 8: kept 13 cv acc 0.939
+  Delta 10: kept 9 cv acc 0.940
+  Delta 12: kept 4 cv acc 0.373
+  Delta 14: kept 0 cv acc 0.373
+  LDA 0.954 5-NN 0.965
+==== 10-2 engel
+(235, 2) income range 377.1 4957.8
+     income  foodexp
+219  2208.8   1318.8
+60   2293.2   1570.4
+118  2340.6   1504.4
+154  2432.4   1424.8
+124  2497.8   1301.1
+104  2551.7    863.9
+58   2822.5   2032.7
+137  4957.8   1827.2
+z=2000 r=200: n=9 incomes [2051.2 1938.  1897.6 1862.  2008.9 1999.3 1827.4 1943.  1808. ] food [1068.   968.4 1033.6  912.9 1509.8 1251.   983.  1305.7  994. ]
+  uniform 1114.03 distance 1260.4977876106195 1260.46
+  sk [1114.03] [1260.46]
+z=2000 r=300: n=13 incomes [2051.2 1768.8 2293.2 1938.  1897.6 1795.3 1862.  2008.9 1999.3 1827.4
+ 1943.  2208.8 1808. ] food [1068.  1143.4 1570.4  968.4 1033.6  831.4  912.9 1509.8 1251.   983.
+ 1305.7 1318.8  994. ]
+  uniform 1145.41 distance 1259.611336292865 1259.65
+  sk [1145.41] [1259.65]
+hand z=2400 r=150: n=4 incomes [2293.2 2340.6 2497.8 2432.4] d [106.8  59.4  97.8  32.4] food [1570.4 1504.4 1301.1 1424.8]
+  uniform 1450.18 distance 1446.18 sk [1446.18]
+hand z=3500 r=500: n=0 incomes [] d [] food []
+lowest incomes [377.1 387.3 387.3]
+  raw r=50: LOO empty 6
+  raw r=100: LOO empty 2
+  raw r=200: LOO empty 2
+  raw r=400: LOO empty 1
+  log r=0.05: LOO empty 2 R2 on non-empty 0.844
+  log r=0.1: LOO empty 2 R2 on non-empty 0.844
+  log r=0.2: LOO empty 1 R2 on non-empty 0.825
+  log r=0.3: LOO empty 1 R2 on non-empty 0.823
+  linear slope [0.4852] intercept 147.48
+==== 10-3 iris
+setosa mean [5.006 3.428 1.462 0.246] median [5.  3.4 1.5 0.2]
+versicolor mean [5.936 2.77  4.26  1.326] median [5.9  2.8  4.35 1.3 ]
+virginica mean [6.588 2.974 5.552 2.026] median [6.5  3.   5.55 2.  ]
+euclidean dist [3.878 0.7   0.991] class [1]
+manhattan dist [6.4  0.95 1.75] class [1]
+ cv euclidean 0.927
+ cv manhattan 0.933
+ LDA 0.98
+  petal r=0.1: LOO acc 0.707 empty 44
+  petal r=0.2: LOO acc 0.920 empty 6
+  petal r=0.3: LOO acc 0.953 empty 1
+  petal r=0.5: LOO acc 0.953 empty 0
+  petal r=1.0: LOO acc 0.960 empty 0
+ far flower proba [[1. 0. 0.]] [0] outlier_label_ [np.int64(0)]
+ label -1 -> [-1] [[0. 0. 0.]]
+iris (e) r=0.3: classes [ 0 10  7] dists [0.1    0.1    0.1414 0.1414 0.2    0.2    0.2    0.2    0.2236 0.2236
+ 0.2236 0.2236 0.2236 0.2236 0.2828 0.2828 0.2828]
+   uniform [[0.    0.588 0.412]]
+   distance [[0.    0.628 0.372]]
+iris (e) r=0.15: classes [0 3 1] dists [0.1    0.1    0.1414 0.1414]
+   uniform [[0.   0.75 0.25]]
+   distance [[0.    0.793 0.207]]

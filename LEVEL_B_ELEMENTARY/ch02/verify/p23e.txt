@@ -1,0 +1,10 @@
+digit 0: N = 178, pixel 24: 0 images inked > 8, theta = 0.0056
+digit 0: N = 178, pixel 36: 0 images inked > 8, theta = 0.0056
+digit 1: N = 182, pixel 24: 0 images inked > 8, theta = 0.0054
+digit 1: N = 182, pixel 36: 162 images inked > 8, theta = 0.8859
+sklearn theta 24, 36 (digits 0, 1): [[0.0056 0.0056]
+ [0.0054 0.8859]]
+BernoulliNB alpha 1e-10: test accuracy 0.8889
+BernoulliNB alpha 1: test accuracy 0.8911
+BernoulliNB alpha 100: test accuracy 0.8756
+MultinomialNB alpha 1: test accuracy 0.9044

@@ -1,0 +1,8 @@
+l1_ratio=1.0: alpha_max=45.16
+  order: bmi s5 bp s3 sex s6 s1 s4 s2 age
+  nonzero at k=10,30,50: [2, 5, 7]
+  s1, s2 at the end: [-30.33  17.02]
+l1_ratio=0.5: alpha_max=90.32
+  order: bmi s5 bp s4 s3 s6 s1 age s2 sex
+  nonzero at k=10,30,50: [6, 9, 9]
+  s1, s2 at the end: [-6.89 -1.39]

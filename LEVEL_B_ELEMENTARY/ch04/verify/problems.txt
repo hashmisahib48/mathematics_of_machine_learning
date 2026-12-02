@@ -1,0 +1,71 @@
+=== 4-1 Grunfeld
+                   invest   value  capital
+firm                                      
+General Motors      608.0  4333.8    648.4
+US Steel            410.5  1971.8    294.9
+General Electric    102.3  1941.3    400.2
+Chrysler             86.1   693.2    121.2
+Atlantic Refining    61.8   231.5    486.8
+IBM                  55.4   419.9    104.3
+Union Oil            47.6   149.8    314.9
+Westinghouse         42.9   670.9     85.6
+Goodyear             41.9   333.6    297.9
+American Steel        6.8    57.5     68.0
+Diamond Match         3.1    70.9      5.9
+corr [[1.    0.862 0.676]
+ [0.862 1.    0.512]
+ [0.676 0.512 1.   ]]
+n 220 c [181.215 141.948] r12 0.5125 sd y 210.108
+alpha_max 1 181.215
+alpha_max 0.5 362.431
+alpha half 181.21538119932154
+enet alpha 40 [7.54  5.623] 133.312
+cv 0.19431131338413835 1.0 11
+=== 4-2 star98
+           mean    std    min     max
+PCTABOVE  43.70  18.42   7.58   92.83
+LOWINC    41.41  20.47   0.00   92.33
+PERASIAN   5.90   8.82   0.00   63.20
+PERBLACK   5.64   8.80   0.00   76.88
+PERHISP   34.40  24.94   2.25   98.82
+PERMINTE  14.69  12.31   0.00   80.17
+AVYRSEXP  14.25   1.90   8.42   20.55
+AVSALK    58.64   5.24  39.73   80.57
+PERSPENK   4.32   0.59   2.91    6.91
+PTRATIO   22.46   2.21  14.32   28.21
+PCTAF     33.63  16.19   0.00   89.13
+PCTCHRT    1.18   6.01   0.00   71.43
+PCTYRRND  11.61  22.71   0.00  100.00
+n 303 p 20 sd y 18.393 max|c| 15.288 LOWINC
+r PERMINTE,PERMINTE_AVSAL 0.9923
+bound at lambda2=0.5 4.579
+cv 0.0924 0.95 12 0.7584
+=== 4-3 statecrime
+         violent  murder  hs_grad  poverty  single  white  urban
+violent     1.00    0.87    -0.38     0.36    0.81  -0.58   0.43
+murder      0.87    1.00    -0.46     0.54    0.88  -0.57   0.30
+hs_grad    -0.38   -0.46     1.00    -0.74   -0.56   0.34  -0.17
+poverty     0.36    0.54    -0.74     1.00    0.49  -0.19  -0.20
+single      0.81    0.88    -0.56     0.49    1.00  -0.75   0.42
+white      -0.58   -0.57     0.34    -0.19   -0.75   1.00  -0.45
+urban       0.43    0.30    -0.17    -0.20    0.42  -0.45   1.00
+                      violent  murder  hs_grad  poverty  single  white  urban
+state                                                                        
+District of Columbia   1348.9    24.2     87.1     18.4    48.0   38.7  100.0
+c {'murder': np.float64(178.78), 'hs_grad': np.float64(-78.92), 'poverty': np.float64(74.7), 'single': np.float64(166.52), 'white': np.float64(-118.85), 'urban': np.float64(88.13)} sd y 205.97
+alpha_max [178.78 357.56]
+loo 9.541 1.0 [145.5   0.   -0.   17.6  -0.   27.8]
+--- 4-3 extra parts
+murder alone alpha 50 rho 1 128.78
+murder alone alpha 50 rho 0.5 5.914615384615384
+murder alone alpha 50 rho 0.1 3.7778260869565217
+alpha20 [13.41 -4.46  4.35 11.97 -7.92  5.97] 5
+bound 10.205769447841268 diff 1.4475175289568831
+--- extra parts 4-1, 4-2 (feasibility)
+4-1h pred 134.2
+4-1i 1 0.136 20977.3
+4-1i 0.5 0.272 24055.8
+4-1i 0.1 1.362 46587.6
+4-2g 1 13.288
+4-2g 0.5 7.144
+4-2g 0.1 5.38857142857143

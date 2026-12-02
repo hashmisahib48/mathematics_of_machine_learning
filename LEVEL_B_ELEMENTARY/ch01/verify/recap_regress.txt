@@ -1,0 +1,4 @@
+LinearRegression test R2 = 0.424  sum|w| = 1.567
+Ridge            test R2 = 0.460  sum|w| = 1.370
+SGDRegressor     test R2 = 0.491  sum|w| = 1.348
+cultivar by cluster: [[0, 0, 59], [65, 3, 3], [0, 48, 0]]

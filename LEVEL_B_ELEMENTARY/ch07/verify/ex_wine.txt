@@ -1,0 +1,7 @@
+C =   0.01: test accuracy 0.981, log loss 0.453
+C =    1.0: test accuracy 1.000, log loss 0.042
+C =  100.0: test accuracy 0.981, log loss 0.014
+[[18, 0, 0], [0, 21, 0], [0, 0, 15]]
+class 0: proline +0.98, alcohol +0.79
+class 1: proline -1.10, alcohol -0.95
+class 2: flavanoids -1.00, color_intensity +0.77

@@ -1,0 +1,8 @@
+ratio [0.6875 0.3125] (178, 2)
+class 0 mean in (z1, z2) [-3.45  1.71]
+class 1 mean in (z1, z2) [-0.08 -2.49]
+class 2 mean in (z1, z2) [4.36 1.59]
+LDA        accuracy 0.994  log loss 0.027
+QDA        accuracy 0.989  log loss 0.035
+GaussianNB accuracy 0.972  log loss 0.101
+logistic   accuracy 0.983  log loss 0.063

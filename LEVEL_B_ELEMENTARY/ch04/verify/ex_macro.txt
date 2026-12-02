@@ -1,0 +1,6 @@
+smallest correlation: 0.978
+           realgdp  realdpi      pop      cpi       m1    R^2
+lasso w     1380.8    921.1      0.0      0.0      0.0 0.9988
+lasso sd     153.6    154.4      0.0      0.0      2.3
+enet  w      597.7    592.9    419.7    329.6    320.8 0.9926
+enet  sd      13.6     13.3      5.3      7.2     19.7

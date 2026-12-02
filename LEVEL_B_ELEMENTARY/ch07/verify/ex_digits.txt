@@ -1,0 +1,8 @@
+lbfgs            n_iter_   73  accuracy 0.9689  max|dW| 4e-02
+newton-cg        n_iter_    8  accuracy 0.9689  max|dW| 5e-03
+newton-cholesky  n_iter_    5  accuracy 0.9689  max|dW| 2e-04
+sag              n_iter_   93  accuracy 0.9689  max|dW| 7e-03
+saga             n_iter_  160  accuracy 0.9689  max|dW| 2e-02
+coef_ shape (10, 64)  test accuracy 0.9689
+top errors (true, predicted, count): [(8, 1, 3), (4, 8, 2), (6, 1, 2)]
+mean top probability: right 0.914  wrong 0.554

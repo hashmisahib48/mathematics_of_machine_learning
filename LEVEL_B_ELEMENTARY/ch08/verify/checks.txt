@@ -1,0 +1,13 @@
+sklearn 1.9.1
+MultinomialNB (*, alpha=1.0, force_alpha=True, fit_prior=True, class_prior=None) partial_fit: True
+BernoulliNB (*, alpha=1.0, force_alpha=True, binarize=0.0, fit_prior=True, class_prior=None) partial_fit: True
+ComplementNB (*, alpha=1.0, force_alpha=True, fit_prior=True, class_prior=None, norm=False) partial_fit: True
+CategoricalNB (*, alpha=1.0, force_alpha=True, fit_prior=True, class_prior=None, min_categories=None) partial_fit: True
+binarize(0,7,8; t=7) = [[0 0 1]]
+unseen category: IndexError
+with min_categories=3: [[0.3846 0.6154]]
+array alpha matches (N+a)/(N_c+sum a): True
+two classes, complement score difference = multinomial (equal priors): True  same labels: True
+ComplementNB class_prior ignored: True
+products [0.004443 0.0024   0.0008  ] sum 0.007643 P(politics) 0.5813
+smallest subnormal 5e-324 ln -744.44 exp(-745) 5e-324 exp(-746) 0.0

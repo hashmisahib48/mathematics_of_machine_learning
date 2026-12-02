@@ -1,0 +1,8 @@
+MultinomialNB z: [[0.5813 0.314  0.1047]] diff 6e-16
+              digits: same labels True, diff 1e-12
+BernoulliNB   z: [[0.2904 0.5948 0.1147]] diff 1e-16
+              digits: same labels True, diff 2e-13
+ComplementNB  z: [[0.5481 0.1734 0.2785]] diff 0e+00
+              digits: same labels True, diff 9e-16
+CategoricalNB z: [[0.4734 0.411  0.1156]] diff 2e-16
+              digits: same labels True, diff 2e-13

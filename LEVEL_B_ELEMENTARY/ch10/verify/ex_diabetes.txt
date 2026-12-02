@@ -1,0 +1,8 @@
+nearest distance: median 1.42 max 2.54
+radius  empty  median count  R2 uniform  R2 distance
+   2.0      8             6      0.028        0.019
+   2.5      1            23      0.301        0.295
+   3.0      0            52      0.355        0.355
+   3.5      0           105      0.335        0.345
+   4.0      0           164      0.284        0.304
+   5.0      0           264      0.203        0.247

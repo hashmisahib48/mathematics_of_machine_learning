@@ -1,0 +1,9 @@
+MultinomialNB    test accuracy 0.904
+ComplementNB     test accuracy 0.820
+BernoulliNB t=0  test accuracy 0.867
+BernoulliNB t=4  test accuracy 0.896
+BernoulliNB t=8  test accuracy 0.891
+CategoricalNB    test accuracy 0.913
+GaussianNB       test accuracy 0.836
+largest L_c per image: median -1107.0, range -1488.7 to -599.8
+images with all exp(L_c) == 0: 449

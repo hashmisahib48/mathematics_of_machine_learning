@@ -1,0 +1,6 @@
+sklearn w: [-0.9402  0.1422  0.798 ] [ 3.3568 -0.0719 -3.2849]
+wine coef_ shape: (3, 13)  max|diff|: 1.3e-12
+probabilities max|diff|: 7.2e-13
+column sums of coef_: 0.0
+rows + 5: max|dP| 1.9e-15; penalty [6.419, 493.919]
+K = 2: rows (2, 13)  max|w1 - w0 - sk|: 1.8e-06

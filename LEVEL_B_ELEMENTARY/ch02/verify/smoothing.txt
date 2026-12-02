@@ -1,0 +1,6 @@
+theta, Eq. 2.5-4:
+ [[0.3333 0.0833 0.1667 0.4167]
+ [0.0833 0.25   0.5    0.1667]]
+log joint: [-6.0276 -8.1479]  posterior: [0.8929 0.1071]
+sklearn theta equal: True
+sklearn posterior:   [[0.8929 0.1071]]

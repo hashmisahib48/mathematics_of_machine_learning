@@ -1,0 +1,2 @@
+1 features: test n 236, outside [0.05, 0.95]: 154; below 0.05: 104 mean p 0.033 share Dole 0.067 (7); above 0.95: 50 mean p 0.952 share Dole 0.940
+6 features: test n 236, outside [0.05, 0.95]: 185; below 0.05: 117 mean p 0.009 share Dole 0.068 (8); above 0.95: 68 mean p 0.990 share Dole 0.985

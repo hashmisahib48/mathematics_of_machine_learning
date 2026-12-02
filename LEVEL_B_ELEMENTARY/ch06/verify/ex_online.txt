@@ -1,0 +1,10 @@
+batch  seen      t_  acc plain  acc avg
+    1    40      41     0.944    0.944
+    2    80      81     0.909    0.937
+    3   120     121     0.937    0.923
+    5   200     201     0.958    0.916
+    9   360     361     0.965    0.958
+   11   426     427     0.965    0.958
+plain test accuracy 0.965  log loss 0.111  epochs 1
+avg   test accuracy 0.958  log loss 0.118  epochs 1
+fit   test accuracy 0.958  log loss 0.099  epochs 10

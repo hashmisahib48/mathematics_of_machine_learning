@@ -1,0 +1,6 @@
+model                  5-fold CV   test
+Dummy (most frequent)      0.399  0.400
+k-NN, k = 5                0.940  0.933
+Logistic                   0.970  1.000
+Gaussian NB                0.970  0.956
+Tree, depth 3              0.873  0.822

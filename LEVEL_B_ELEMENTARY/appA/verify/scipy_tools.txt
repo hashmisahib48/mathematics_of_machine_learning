@@ -1,0 +1,5 @@
+logsumexp: 1000.349  softmax: [0.7054 0.2595 0.0351]
+L-BFGS-B: [ 1. -2.]  iterations: 2
+SLSQP: [0.5 0.5]
+generalized eigenvalues: [1. 2.]
+log density at (1, 1): -2.7205

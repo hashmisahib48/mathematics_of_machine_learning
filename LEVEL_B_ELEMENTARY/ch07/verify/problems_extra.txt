@@ -1,0 +1,9 @@
+7-1(h) expected class 4.718 argmax 6
+7-1(i) {'logpopul': np.float64(-0.441), 'selfLR': np.float64(2.899), 'age': np.float64(-0.154), 'educ': np.float64(0.503), 'income': np.float64(0.635)}
+7-2(g) ln4 1.3863
+7-2(h) gd 2118 lbfgs 39 max|dW| 1.1e-04
+7-3(h) p - y [ 0.0201  0.0478 -0.8734  0.3279  0.4776] sum 0.0
+7-3(i) C_ 0.03162277660168379
+7-2(i) P first traveler [[0.1263 0.1826 0.078  0.6131]] air-car log-odds -1.5796
+7-3(j) softmax 1.2116
+7-3(j) ovr 1.2135

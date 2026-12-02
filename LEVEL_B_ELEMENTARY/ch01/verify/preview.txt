@@ -1,0 +1,5 @@
+test accuracies: [1.0, 1.0, 1.0, 1.0, 1.0, 0.978]
+Lasso, zero weights of 12: 6
+LDA, share of separation: [0.687 0.313]
+radius 2.5: accuracy 0.978, test wines with no neighbor 7
+radius 3.0: accuracy 1.000, test wines with no neighbor 0

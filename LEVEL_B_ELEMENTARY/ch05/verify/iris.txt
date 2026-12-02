@@ -1,0 +1,9 @@
+setosa: mistakes [2, 2, 0]  w = [-0.5 -0.8]  b = 2.0
+R = 7.342  gamma = 0.2685  bound = 748
+seed 0: n_iter_ 12  train 0.619  test 0.622
+seed 1: n_iter_ 13  train 0.781  test 0.733
+seed 2: n_iter_  9  train 0.743  test 0.733
+seed 3: n_iter_ 11  train 0.886  test 0.956
+seed 4: n_iter_ 10  train 0.743  test 0.711
+averaged:          train 0.886  test 0.933
+coef_ shape (3, 2)

@@ -1,0 +1,8 @@
+alpha_   : 1.1423
+grid     : 100 values from 49.45 to 0.0494
+nonzero  : 8 of 10; zero: ['s2', 's4']
+alpha 3.0: keeps sex bmi bp s2 s3 s5
+           test R2 0.3537
+alpha 6.0: keeps bmi bp s3 s5
+           test R2 0.3386
+test R2  : lasso 0.356  least squares 0.3594

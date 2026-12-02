@@ -1,0 +1,51 @@
+ digit  images  mean_ink   N_c  N_c_pix27  N_c_pix36  D_c_pix27  D_c_pix36
+     0     178     316.9 56415        355          8         16          0
+     1     182     313.2 57007       2600       2492        169        172
+     2     177     313.9 55566        839       1857         48        128
+     3     183     306.8 56151       1636       2205        112        158
+     4     181     310.7 56239       1150       2356         69        162
+     5     182     307.2 55915       2191       1608        157        112
+     6     181     311.2 56336       1468       2178         97        155
+     7     179     303.3 54289       1119       2643         73        172
+     8     174     329.9 57408       2300       2248        163        155
+     9     180     313.3 56392       2194        917        158         58
+mean inked pixels per image at t = 7: 20.7
+pixel 27 = row 3, col 3; pixel 36 = row 4, col 4 (from 0)
+theta digit 0 pix27, pix36 alpha=1: [0.0063  0.00016]  by formula 0.0063 0.00016
+theta digit 1 pix27, pix36 alpha=1: [0.04557 0.04368]  by formula 0.04557 0.04368
+ digit  images  mean_on  D_c_pix27  D_c_pix36
+     0     178     21.2         16          0
+     1     182     20.3        169        172
+     2     177     20.9         48        128
+     3     183     20.1        112        158
+     4     181     20.5         69        162
+     5     182     20.4        157        112
+     6     181     20.7         97        155
+     7     179     19.9         73        172
+     8     174     22.0        163        155
+     9     180     20.8        158         58
+Bernoulli t=7 absent-term sums sum_j ln(1-theta_cj): [-53.31 -42.43 -43.64 -44.11 -43.18 -45.66 -52.03 -40.54 -44.36 -41.09]
+theta pix36 digits 0,1: [0.0056 0.9402]  ln(1-theta): [-0.0056 -2.817 ]
+share of pixels never on in class (D=0): [23, 20, 18, 19, 17, 18, 25, 21, 20, 17]
+                 no  yes
+rate_marriage           
+1                25   74
+2               127  221
+3               446  547
+4              1518  724
+5              2197  487
+             no  yes
+religious           
+1           613  408
+2          1448  819
+3          1715  707
+4           537  119
+totals {0: 4313, 1: 2053} 6366
+theta rate=5 [0.509  0.2371] theta rel=4 [0.1246 0.0583] L [-3.147  -5.4124] posterior [0.906 0.094]
+sklearn two features [[0.906 0.094]]
+children=0 counts (no, yes): [1912, 502]
+theta children=0 [0.4429 0.2443] posterior [0.9459 0.0541]
+sklearn three features [[0.9459 0.0541]]
+alpha=0 gives zeros: True  equals N/N_c where positive: True
+rating1 [25, 74] relig1 [613, 408] children1 [747, 412]
+part (k) log joints [-9.2055 -7.6655] posterior [0.1765 0.8235]  sklearn [[0.1765 0.8235]]

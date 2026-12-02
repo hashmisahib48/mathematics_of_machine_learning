@@ -1,0 +1,45 @@
+== 6.1 exact minimizers, alpha = 0.1
+hinge           w = [0.8 0.4] b = -0.6000 E = 0.0400 margins [1.  1.  1.  1.4] score(1,0) = 0.2000
+log_loss        w = [1.3978 0.6951] b = -0.8944 E = 0.2621 margins [1.894 1.901 1.597 2.285] score(1,0) = 0.5034
+   P(+1 | (1,0)) = 0.6233
+modified_huber  w = [0.7555 0.3434] b = -0.5137 E = 0.0371 margins [0.929 0.997 0.926 1.201] score(1,0) = 0.2418
+   P(+1 | (1,0)) = 0.6209
+squared_hinge   w = [0.7555 0.3434] b = -0.5137 E = 0.0371 margins [0.929 0.997 0.926 1.201] score(1,0) = 0.2418
+perceptron      w = [0. 0.] b = 0.0000 E = 0.0000 margins [ 0.  0. -0. -0.] score(1,0) = 0.0000
+hinge candidate (0.8,0.4,-0.6): E = 0.04000000000000001 margins [1.  1.  1.  1.4]
+   beta (pts 1-3): [ 0.16 -0.    0.16]
+== 6.2 optimal schedule
+alpha=0.2: eta1 = 1.4953, t0 = 3.3437, eta_2..4 = [1.1511, 0.9357, 0.7882] eta_1e6 = 5.000e-06
+   sklearn (no penalty, 2 points): w = [2.6464 1.8396]  check eta1*x1+eta2*(-1)(-1,1)? [2.6464 1.8396]
+alpha=0.0001: eta1 = 10.0000, t0 = 1000.0000, eta_2..4 = [9.99, 9.98, 9.9701] eta_1e6 = 9.990e-03
+   sklearn (no penalty, 2 points): w = [19.99 10.01]  check eta1*x1+eta2*(-1)(-1,1)? [19.99 10.01]
+alpha=0.01: eta1 = 3.1623, t0 = 31.6228, eta_2..4 = [3.0653, 2.9742, 2.8883] eta_1e6 = 1.000e-04
+   sklearn (no penalty, 2 points): w = [6.2276 3.2592]  check eta1*x1+eta2*(-1)(-1,1)? [6.2276 3.2592]
+== 6.4-1 one epoch, hinge, alpha = 0.2, eta = 0.5
+step 1: m = 0.0000, L' = -1, w = [0.5 1. ], b = 0.5000
+step 2: m = 1.5000, L' = 0, w = [0.45 0.9 ], b = 0.5000
+step 3: m = -0.9500, L' = -1, w = [0.905 0.31 ], b = 0.0000
+step 4: m = 0.6200, L' = -1, w = [0.8145 1.279 ], b = -0.5000
+   training margins: [2.8725 1.129  0.0355 3.058 ]  E = 0.4711
+   initial E = 1.0
+== 6.4-1(b) optimal rates for alpha = 0.2, one epoch with sklearn
+   sklearn w, b = [1.5764 0.7882] [0.5597]
+   t=1: eta = 1.4953, decay = 0.7009, m = 0.0000, w = [1.4953 2.9907], b = 1.4953
+   t=2: eta = 1.1511, decay = 0.7698, m = 4.4860, w = [1.1511 2.3022], b = 1.4953
+   t=3: eta = 0.9357, decay = 0.8129, m = -2.6464, w = [1.8714 0.9357], b = 0.5597
+   t=4: eta = 0.7882, decay = 0.8424, m = 1.3117, w = [1.5764 0.7882], b = 0.5597
+== 6.4-2 PA-I and PA-II, C = 0.4, no intercept
+pa1 step 1: m = 0.0000, loss = 1.0000, |x|^2 = 5, l/|x|^2 = 0.2000, tau = 0.2000, w = [0.2 0.4]
+pa1 step 2: m = 0.4000, loss = 0.6000, |x|^2 = 4, l/|x|^2 = 0.1500, tau = 0.1500, w = [0.5 0.4]
+pa1 step 3: m = 0.1000, loss = 0.9000, |x|^2 = 2, l/|x|^2 = 0.4500, tau = 0.4000, w = [0.9 0. ]
+pa1 step 4: m = 0.0000, loss = 1.0000, |x|^2 = 4, l/|x|^2 = 0.2500, tau = 0.2500, w = [0.9 0.5]
+   new margins [1.9 1.8 0.4 1. ]  margin of point 4 after its step: 1.0
+   sklearn [0.9 0.5]
+pa2 step 1: m = 0.0000, loss = 1.0000, |x|^2 = 5, l/|x|^2 = 0.2000, tau = 0.1600, w = [0.16 0.32]
+pa2 step 2: m = 0.3200, loss = 0.6800, |x|^2 = 4, l/|x|^2 = 0.1700, tau = 0.1295, w = [0.419 0.32 ]
+pa2 step 3: m = 0.0990, loss = 0.9010, |x|^2 = 2, l/|x|^2 = 0.4505, tau = 0.2772, w = [0.6963 0.0428]
+pa2 step 4: m = 0.0856, loss = 0.9144, |x|^2 = 4, l/|x|^2 = 0.2286, tau = 0.1742, w = [0.6963 0.3911]
+   new margins [1.4785 1.3925 0.3051 0.7823]  margin of point 4 after its step: 0.7823
+   sklearn [0.6963 0.3911]
+== modified huber probabilities of the 6.4-1 epoch weights at (1,0)
+   f = 0.3145  p = 0.6572

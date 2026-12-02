@@ -1,0 +1,9 @@
+(*, Cs=10, l1_ratios='warn', fit_intercept=True, cv=None, dual=False, penalty='deprecated', scoring='warn', solver='lbfgs', tol=0.0001, max_iter=100, class_weight=None, n_jobs=None, verbose=0, refit=True, intercept_scaling=1.0, random_state=None, use_legacy_attributes='warn')
+['The fitted attributes of LogisticRegressionCV will be simplified in scikit-learn 1.10 to remove redundancy. Set`use_lega']
+C_ [10. 10. 10. 10. 10. 10. 10. 10. 10. 10.] test acc -0.1036 test logloss 0.1036
+C 0.01 acc 0.9067 logloss 1.1271 max|w| 0.46
+C 0.1 acc 0.9489 logloss 0.3856 max|w| 1.28
+C 1 acc 0.9689 logloss 0.1565 max|w| 2.53
+C 10 acc 0.9689 logloss 0.1033 max|w| 5.38
+C 100 acc 0.9622 logloss 0.1351 max|w| 10.06
+C 1000 acc 0.9644 logloss 0.2288 max|w| 15.85

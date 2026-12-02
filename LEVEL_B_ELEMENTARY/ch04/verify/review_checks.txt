@@ -1,0 +1,8 @@
+sweep 1 dist 0.16027 
+sweep 2 dist 0.08308 ratio 0.5184
+sweep 3 dist 0.04307 ratio 0.5184
+sweep 4 dist 0.02233 ratio 0.5184
+sweep 5 dist 0.01157 ratio 0.5184
+factor (g/(v+l2))^2 = 0.5184
+alpha_1 357.56 alpha_2 333.46 alpha_100 0.3576 first k<20: 43
+nonzero at alpha_k: ['murder', 'hs_grad', 'poverty', 'single', 'white', 'urban']

@@ -1,0 +1,8 @@
+margins    [ 2.5  0.5 -0.5  2. ]
+zero-one   [0. 0. 1. 0.]  mean 0.25
+hinge      [0.  0.5 1.5 0. ]  mean 0.5
+logistic   [0.0789 0.4741 0.9741 0.1269]  mean 0.4135
+sq. hinge  [0.   0.25 2.25 0.  ]  mean 0.625
+perceptron [0.  0.  0.5 0. ]  mean 0.125
+mean gradient, hinge: [-0.5 -0.5]
+mean gradient, logistic: [-0.3069 -0.2305]

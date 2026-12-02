@@ -1,0 +1,76 @@
+=== P5-1 wine
+n 107 [59  0 48] means [13.47962617  1.99504673] sd [0.57066272 1.14964877]
+  row 22 0 12.93 2.41 [-0.96  0.36]
+  row 175 2 13.4 0.75 [-0.14 -1.08]
+  row 25 0 13.5 2.61 [0.04 0.53]
+  row 171 2 12.2 0.49 [-2.24 -1.31]
+  row 18 0 13.83 3.4 [0.61 1.22]
+  row 134 2 12.7 1.2 [-1.37 -0.69]
+  hand run: mistakes [3, 1, 0] w [ 0.41 -2.49] b 0.0
+  final direction: gamma_u 0.4582  R 2.7810  R^2 7.7337  bound 36.8
+  best: gamma 0.5227 bound 28.3
+    ep1 row1 t=0.0000 -> w=[ 0.96 -0.36] b=-1.0
+    ep1 row2 t=-0.7456 -> w=[ 0.82 -1.44] b=0.0
+    ep1 row6 t=-0.1298 -> w=[-0.55 -2.13] b=1.0
+    ep2 row1 t=0.7612 -> w=[ 0.41 -2.49] b=0.0
+  std all: epochs 3 mistakes [5, 2, 0] w [-0.38617177 -3.68369314] b -1.0  R 2.851 g 0.2842 bound 100.7
+  raw all: epochs 9 mistakes 17  R 15.237 g 0.3209 bound 2254
+  cultivar 0 vs rest: last epoch mistakes 8
+  cultivar 1 vs rest: last epoch mistakes 8
+  cultivar 2 vs rest: last epoch mistakes 4
+  3 cultivars cv p 0.8713
+  3 cultivars cv a 0.9159
+=== P5-2 cancer
+  row 344 0 22.75 0.2255 [1.34 1.69]
+  row 22 1 10.23 0.06227 [-1.25 -0.8 ]
+  row 298 0 13.36 0.0716 [-0.6  -0.65]
+  row 286 1 13.5 0.008772 [-0.57 -1.61]
+  row 7 0 22.88 0.1932 [1.37 1.2 ]
+  row 333 1 11.98 0.02022 [-0.89 -1.44]
+  hand run: mistakes [2, 2, 0] w [-1.39 -1.19] b -2.0
+  final direction: gamma_u 0.1448  R 2.3773  R^2 5.6517  bound 269.6
+  best: gamma 0.1926 bound 152.3
+    ep1 row1 t=0.0000 -> w=[-1.34 -1.69] b=-1.0
+    ep1 row3 t=0.9025 -> w=[-0.74 -1.04] b=-2.0
+    ep2 row2 t=-0.2430 -> w=[-1.99 -1.84] b=-1.0
+    ep2 row3 t=1.3900 -> w=[-1.39 -1.19] b=-2.0
+  two features: last 5 epochs [40, 38, 44, 40, 40] acc 0.9174
+  30 std all: R 20.570 g 0.001393 bound 218,204,379
+  ours 20000 epochs: mistakes 169217 last epochs [9, 9, 11] train acc 0.9877
+  cv default 0.9631
+  cv tolNone 0.9631
+  cv averaged 0.9684
+  l2 alpha 0.0001 eta0 1.0 0.9666
+  l2 alpha 0.0001 eta0 0.01 0.9561
+  l2 alpha 0.001 eta0 1.0 0.9543
+  l2 alpha 0.001 eta0 0.01 0.9684
+  l2 alpha 0.01 eta0 1.0 0.8998
+  l2 alpha 0.01 eta0 0.01 0.9596
+=== P5-3 digits
+  n_iter 29 train 0.9302 test 0.9067
+  test digit 6 (index 5) true 1 pred 8 scores [ -9768.   1282.  -8348.  -5706.  -4039. -11745. -10297.  -9919.   4428.
+ -15202.]
+  |w| per class [ 400.1 1294.4  480.9  810.8  598.5  657.8  750.   664.1  948.8 1054.6]
+  digit 0 vs rest: epochs 5 last mistakes 0
+  digit 1 vs rest: epochs 200 last mistakes 27
+  digit 2 vs rest: epochs 4 last mistakes 0
+  digit 3 vs rest: epochs 200 last mistakes 18
+  digit 4 vs rest: epochs 23 last mistakes 0
+  digit 5 vs rest: epochs 108 last mistakes 0
+  digit 6 vs rest: epochs 38 last mistakes 0
+  digit 7 vs rest: epochs 60 last mistakes 0
+  digit 8 vs rest: epochs 200 last mistakes 59
+  digit 9 vs rest: epochs 200 last mistakes 12
+  most confused true 1 pred 8 17
+  averaged test 0.9667
+  seed 0 0.9067
+  seed 1 0.9311
+  seed 2 0.9467
+  seed 3 0.9444
+  seed 4 0.94
+=== extra numbers
+  P5-2 distances to final line: [3.21   0.3768 0.2145 0.387  2.9141 0.5196]
+  P5-3 distances: [-24.42   0.99 -17.36  -7.04  -6.75 -17.85 -13.73 -14.94   4.67 -14.42] argmax 8
+  P5-3 standardized pipeline test acc: 0.9378
+  P5-1(g) margins after first update: [ 2.0512 -0.7456  1.1524 -2.6788  0.8536 -2.0668]  |x~_1|^2 = 2.0512
+  P5-3(h) stored numbers: 650 vs 86208

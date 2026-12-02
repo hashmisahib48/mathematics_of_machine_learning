@@ -1,0 +1,4 @@
+rating 1 removed min_categories default [[0.2211 0.7789]]
+rating 1 removed min_categories full [[0.2211 0.7789]]
+religiousness 4 removed min_categories default IndexError
+religiousness 4 removed min_categories full [[0.3797 0.6203]]

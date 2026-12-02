@@ -1,0 +1,6 @@
+alphas: [45.16, 8.031, 1.428, 0.254, 0.045]
+nonzero weights: [ 0  4  7  9 10]
+alpha_: 0.8462  grid: 100
+caught: ['ConvergenceWarning']
+seen: 178  accuracy: 0.972
+alpha now: 0.01

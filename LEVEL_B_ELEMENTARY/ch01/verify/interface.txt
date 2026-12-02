@@ -1,0 +1,4 @@
+column 0, mean and sd: 0.0 1.0
+probabilities: [[0.52, 0.48, 0.0], [0.0, 0.559, 0.441]] sums: [1. 1.]
+wines seen: 178 same means: True same variances: True
+var_smoothing: 0.001

@@ -1,0 +1,7 @@
+threshold None: class 1, same as sklearn True
+  d_kj [[-2.939, 0.233], [0.0, -0.467], [2.939, 0.233]]
+threshold 0.5: class 0, same as sklearn True
+  d_kj [[-2.439, 0.0], [0.0, 0.0], [2.439, 0.0]]
+r=1.0 uniform  p=[0. 1. 0.] 1 t=nan True
+r=2.0 uniform  p=[0.5 0.5 0. ] 0 t=16.000 True
+r=2.0 distance p=[0.4142 0.5858 0.    ] 1 t=16.686 True

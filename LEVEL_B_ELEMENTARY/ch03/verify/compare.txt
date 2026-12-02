@@ -1,0 +1,13 @@
+deliveries, alpha 2: [3.1986 0.    ]
+   intercept_ 9.5274   max |dw| 0e+00
+   n_iter_ 2 2   dual_gap_ 1.8e-15 2.8e-15
+deliveries, alpha 1: [3.308  0.3345]
+   intercept_ 8.3345   max |dw| 9e-16
+   n_iter_ 8 8   dual_gap_ 5.6e-04 5.6e-04
+predict 6 km, 2 stops: [28.852]
+diabetes, alpha 0.1: 7 of 10 non-zero
+   intercept_ 152.1335   max |dw| 2e-13
+   n_iter_ 21 21   dual_gap_ 5.0e-02 5.0e-02
+diabetes, alpha 1: 3 of 10 non-zero
+   intercept_ 152.1335   max |dw| 6e-14
+   n_iter_ 8 8   dual_gap_ 1.3e-02 1.3e-02

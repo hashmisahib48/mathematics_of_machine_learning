@@ -1,0 +1,7 @@
+R = 20.12  gamma = 0.0402  bound = 250,503
+ours: 241 epochs, 1808 mistakes, test 0.944
+seed 0    train 0.972  test 0.944
+seed 1    train 0.977  test 0.944
+seed 2    train 0.981  test 0.951
+averaged  train 0.988  test 0.965
+logistic  train 0.991  test 0.958

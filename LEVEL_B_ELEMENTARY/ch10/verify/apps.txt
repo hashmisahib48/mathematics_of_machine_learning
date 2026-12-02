@@ -1,0 +1,23 @@
+wine 5-fold: raw NC 0.725 std NC 0.972 std manhattan 0.961 LDA 0.994 std 5-NN 0.961
+linear scores reproduce NC: True
+raw wine: predict != argmax proba for 49 of 178; train acc predict 0.725 proba 0.961
+empirical priors predict acc 0.966 priors [0.331 0.399 0.27 ]
+wine LOO radius:
+  r=2.0 loo acc 0.899 empty 56 median 2
+  r=2.5 loo acc 0.972 empty 19 median 8
+  r=3.0 loo acc 0.966 empty 5 median 20
+  r=3.5 loo acc 0.983 empty 3 median 37
+  r=4.0 loo acc 0.955 empty 0 median 54
+  r=4.5 loo acc 0.966 empty 0 median 68
+  r=5.0 loo acc 0.871 empty 0 median 92
+  LOO check r=3.5 0.983
+  5-fold radius 3.5 in pipeline 0.983
+digits 5-fold: NC 0.898 manhattan 0.885 shrink 2 0.904 LDA 0.951 1-NN 0.988
+digits nn distance median 16.12 max 32.11
+  digits r=20 loo acc 0.865 empty 271 median 4
+  digits r=25 loo acc 0.973 empty 39 median 16
+  digits r=30 loo acc 0.979 empty 1 median 47
+  digits r=35 loo acc 0.962 empty 0 median 109
+digits zero-sd pixels 3
+diabetes 40-NN R2 0.372
+r2 with NaN raises ValueError: Input contains NaN.

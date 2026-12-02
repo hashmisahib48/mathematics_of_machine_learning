@@ -1,0 +1,6 @@
+svd   max|dP| 6e-14  max|dcoef| 55.4  rows equal: True
+lsqr  max|dP| 8e-13  max|dcoef|  0.0  rows equal: True
+eigen max|dP| 3e-14  max|dcoef|  0.0  rows equal: True
+ratio [0.6875 0.3125] [0.6875 0.3125]  transform equal: True
+QDA svd   reg_param=0.1: max|dP| to own r=0.1 8e-16, to r=0 5e-01
+QDA eigen reg_param=0.1: max|dP| to own r=0.1 5e-01, to r=0 1e-15

@@ -1,0 +1,35 @@
+IRIS (accuracy, log loss)
+  LDA all4 0.980 0.052 petals 0.960 0.086
+  QDA all4 0.967 0.069 petals 0.967 0.070
+  QDA r=0.1 all4 0.960 0.086 petals 0.947 0.102
+  GNB all4 0.960 0.128 petals 0.960 0.082
+  ratio [0.9912 0.0088]
+  class 0 det 1.949e-06 trace 0.303
+  class 1 det 1.747e-05 trace 0.612
+  class 2 det 1.224e-04 trace 0.871
+  det pooled 4.365e-05
+  QDA train errors 3 LDA 3
+CANCER (569, 30) [212 357]
+  smallest variances [6.98938631e-06 8.99927022e-06 3.80055080e-05]
+  LDA 0.954 0.140
+  LDA auto 0.958 0.115
+  LDA 0.5 0.882 0.322
+  std QDA r=0.1 0.965 0.147
+  std QDA r=0.5 0.967 0.092
+  GNB 0.939 0.604
+  QDA raw LinAlgError The covariance matrix of class 0 is not full rank. Increase the value 
+  std QDA LinAlgError The covariance matrix of class 1 is not full rank. Increase the value 
+  LW alpha class 0 0.0549
+   std eig min/max 2.67e-04 10.17
+  LW alpha class 1 0.0449
+   std eig min/max 1.63e-04 8.97
+  small training sets: n_train, LDA, LDA auto, std QDA r=0.5 (mean of 50 splits)
+   20 0.841 0.920 nan
+   40 0.816 0.943 nan
+   60 0.892 0.948 nan
+   100 0.926 0.951 0.959
+   200 0.948 0.956 0.962
+  priors on cancer: recall malignant, recall benign, accuracy (5-fold CV predictions)
+   None 0.896 0.994 0.958 missed malignant 22
+   [0.5, 0.5] 0.939 0.989 0.97 missed malignant 13
+   [0.7, 0.3] 0.958 0.947 0.951 missed malignant 9

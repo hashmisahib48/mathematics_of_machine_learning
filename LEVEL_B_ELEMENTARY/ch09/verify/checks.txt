@@ -1,0 +1,24 @@
+signatures
+ (solver='svd', shrinkage=None, priors=None, n_components=None, store_covariance=False, tol=0.0001, covariance_estimator=None)
+ (*, solver='svd', shrinkage=None, priors=None, reg_param=0.0, store_covariance=False, tol=0.0001, covariance_estimator=None)
+pooled = scatter/n: True
+rank S_B 2  total = within + between: True
+eigenvalues [9.0817 4.1285 0.    ]  ratio [0.6875 0.3125]
+Fisher ratio at v1 9.0817  v^T S_W v 1.0
+max ratio of 20000 random directions 4.7297
+LW alpha formula 0.249423  sklearn 0.249423
+shrunk formula True
+ class 0 auto alpha 0.2494
+ class 1 auto alpha 0.3528
+ class 2 auto alpha 0.3485
+covariance_ = sum priors_k Sigma_k: True
+intercept formula: True
+QDA cov = 0.8 Sigma_0 + 0.2 I: True
+binary coef_ shape (1, 13) intercept_ (1,)
+svd + shrinkage: NotImplementedError shrinkage not supported with 'svd' solver.
+lsqr transform: NotImplementedError transform not implemented for 'lsqr' solver (use 'svd' or 'eigen').
+n_components=3: ValueError n_components cannot be larger than min(n_features, n_classes - 1).
+8-flower LDA accuracy on 100 flowers 0.92
+8-flower QDA accuracy on 100 flowers 0.93
+8-flower QDA r=0.1 accuracy on 100 flowers 0.93
+Eq 9.2-12 nearest-mean form: differences constant per row: True

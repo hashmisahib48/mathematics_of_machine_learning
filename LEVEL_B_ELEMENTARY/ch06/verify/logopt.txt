@@ -1,0 +1,6 @@
+  1 epochs: max|dw| = 1.3e-13
+  3 epochs: max|dw| = 6.0e-11
+  5 epochs: max|dw| = 1.9e-08
+ 10 epochs: max|dw| = 6.6e-05
+ 20 epochs: max|dw| = 2.2e+00
+default stopping rule: epochs 64 65

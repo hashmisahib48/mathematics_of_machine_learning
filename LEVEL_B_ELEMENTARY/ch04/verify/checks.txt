@@ -1,0 +1,7 @@
+least squares test R2 same split 0.3594
+corr s1 s2 0.897
+enet: w2 enters at alpha 5.228 ; analytic 5.233105012119287
+lasso: w2 enters at alpha 0.126
+l1_ratio=0: Automatic alpha grid generation is not supported for l1_rati
+warnings with alphas=100: 0
+n_alphas warning: 'n_alphas' was deprecated in 1.9 and will be removed in 1.11

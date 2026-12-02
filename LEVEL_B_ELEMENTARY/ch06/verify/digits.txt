@@ -1,0 +1,11 @@
+loss            test acc  epochs  coef_ shape
+hinge              0.949     167   (10, 64)
+log_loss           0.944     182   (10, 64)
+modified_huber     0.949     880   (10, 64)
+squared_hinge      0.944      72   (10, 64)
+perceptron         0.947     216   (10, 64)
+PA-I               0.938      25   (10, 64)
+log_loss        test 0 (a 2): 2:1.000 3:0.000 0:0.000
+modified_huber  test 0 (a 2): 0:0.100 1:0.100 2:0.100
+log_loss        test 1 (a 0): 0:1.000 8:0.000 9:0.000
+modified_huber  test 1 (a 0): 0:1.000 1:0.000 2:0.000

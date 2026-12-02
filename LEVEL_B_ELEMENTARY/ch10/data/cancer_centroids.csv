@@ -1,0 +1,9 @@
+feature,mean_malignant,mean_benign,pooled_sd,d_malignant,d_benign
+mean radius,0.947,-0.563,0.685,11.242,-11.242
+mean texture,0.539,-0.32,0.911,5.577,-5.577
+mean smoothness,0.465,-0.276,0.935,4.753,-4.753
+mean fractal dimension,-0.017,0.01,1.002,-0.164,0.164
+texture error,-0.011,0.006,1.002,-0.106,0.106
+smoothness error,-0.087,0.052,1.0,-0.858,0.858
+worst perimeter,1.016,-0.603,0.623,12.553,-12.553
+worst concave points,1.03,-0.612,0.61,12.842,-12.842

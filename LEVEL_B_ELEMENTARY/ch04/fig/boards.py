@@ -1,0 +1,53 @@
+"""The slates in the sidebar of Chapter 4: the small steps of the derivations."""
+import sys, os
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, '..', 'lib'))
+from slate import hang
+B = {
+ 'bRidge': [('h', 'Ridge in Level A scaling'),
+            ('t', 'With $\\rho=0$, multiplying Eq. 4.2-1 by $2n$ gives'),
+            ('m', r'$\sum_i(y_i-\hat y_i)^2+n\alpha\sum_j w_j^2$'),
+            ('t', 'the ridge objective of Level A, Chapter 4, with penalty $n\\alpha$.')],
+ 'bOne': [('h', 'One coordinate'),
+          ('t', 'Expand the square of Eq. 4.2-4:'),
+          ('m', r'$(e_i^{(j)}-\tilde x_{ij}w_j)^2=(e_i^{(j)})^2$'),
+          ('m', r'$\;-2\tilde x_{ij}e_i^{(j)}w_j+\tilde x_{ij}^2w_j^2$'),
+          ('t', 'Divide the sums by $2n$; the first term does not contain $w_j$:'),
+          ('m', r'$\frac{v_j}{2}w_j^2-z_jw_j+\mathrm{const}$')],
+ 'bSoft': [('h', 'Reminder from Chapter 3'),
+           ('t', 'For $a>0$ the minimum of'),
+           ('m', r'$\frac{a}{2}w^2-zw+\lambda|w|$'),
+           ('t', 'is at $w=S(z,\\lambda)/a$: zero when $|z|\\leq\\lambda$, otherwise $(z\\mp\\lambda)/a$. Here $a=v_j+\\lambda_2$.')],
+ 'bFull': [('h', 'Partial from full residual'),
+           ('t', 'The full residual adds back feature $j$:'),
+           ('m', r'$e_i^{(j)}=e_i+\tilde x_{ij}w_j$'),
+           ('t', 'Multiply by $\\tilde x_{ij}$, sum, divide by $n$:'),
+           ('m', r'$z_j=\frac{1}{n}\sum_i\tilde x_{ij}e_i+v_jw_j$')],
+ 'bGroup': [('h', 'From Eq. 4.2-9 to 4.2-10'),
+            ('t', 'Cauchy–Schwarz inequality:'),
+            ('m', r'$|\sum_i a_ib_i|\leq\|\mathbf{a}\|\,\|\mathbf{b}\|$'),
+            ('t', 'At the minimum $J(\\hat{\\mathbf{w}})\\leq J(\\mathbf{0})$, so'),
+            ('m', r'$\frac{1}{2n}\|\mathbf{e}\|^2\leq\frac{1}{2n}\|\tilde{\mathbf{y}}\|^2$'),
+            ('t', 'With $v_j=v_k=1$:'),
+            ('m', r'$\|\tilde{\mathbf{x}}_j-\tilde{\mathbf{x}}_k\|^2=2n(1-r_{jk})$')],
+ 'bAug': [('h', 'Augmented data'),
+          ('t', 'The $p$ extra rows add'),
+          ('m', r'$\frac{1}{2n}\sum_j\left(0-\sqrt{n\lambda_2}\,w_j\right)^2$'),
+          ('m', r'$=\frac{\lambda_2}{2}\sum_j w_j^2$'),
+          ('t', 'and the extra residuals are $-\\sqrt{n\\lambda_2}\\,w_j$, so'),
+          ('m', r'$\frac{1}{n}X^{*\mathsf{T}}\mathbf{e}^{*}=\mathbf{q}$')],
+ 'bMax': [('h', 'Why all weights are zero'),
+          ('t', 'At $\\mathbf{w}=\\mathbf{0}$ the residual is $\\tilde{\\mathbf{y}}$. The second line of Eq. 4.2-8 holds for every $j$ when'),
+          ('m', r'$\frac{1}{n}\left|\sum_i\tilde x_{ij}\tilde y_i\right|\leq\alpha\rho$'),
+          ('t', 'which is $\\alpha\\geq\\alpha_{\\max}$.')],
+ 'bEx1': [('h', 'Numerical check'),
+          ('t', 'Eq. 4.2-8 at the solution, with $e_4=-0.5249$, $e_5=1.6179$:'),
+          ('m', r'$\frac{1}{5}\sum_i\tilde x_{i1}e_i=1.0399$'),
+          ('m', r'$=0.5+0.5(1.0797)$'),
+          ('m', r'$\frac{1}{5}\sum_i\tilde x_{i2}e_i=0.6113$'),
+          ('m', r'$=0.5+0.5(0.2226)$')],
+ 'bTwin': [('h', 'Equal weights for twins'),
+           ('t', 'Swapping $w_1$ and $w_2$ leaves $J$ unchanged. For $\\lambda_2>0$ the minimum is unique, so it must satisfy $w_1=w_2$.')],
+}
+if __name__ == '__main__':
+    for k, v in B.items():
+        hang('H3', v, os.path.join(HERE, 'png', k + '.png')); print(k)

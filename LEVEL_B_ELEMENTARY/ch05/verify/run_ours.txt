@@ -1,0 +1,6 @@
+w = [1. 1.]  b = -3.0
+mistakes per epoch: [3, 2, 0]  n_iter_ = 3
+scores t: [ 5. -2.  3.  6. -1. -3.]
+new student (4, 2): 1
+XOR mistakes: [4, 4, 4, 4, 4]  w = [0. 0.]  b = 0.0
+warning: no separating hyperplane found

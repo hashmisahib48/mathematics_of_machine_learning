@@ -1,0 +1,58 @@
+=== P2-1 diabetes, orthonormal features and soft thresholding
+n 442 z = Q^T y [-304.18   17.13 -909.37  359.6   -42.32  -71.12  487.16   42.68  242.6
+   55.5 ]
+||y|| 1618.95 L1 z 2531.66 L2 z 1164.91 max 909.37
+lam 50 soft [-254.18    0.   -859.37  309.6    -0.    -21.12  437.16    0.    192.6
+    5.5 ] nonzero 7 lasso agrees True
+   L1 of soft 2079.54 RSS 1285391.0
+lam 150 soft [-154.18    0.   -759.37  209.6    -0.     -0.    337.16    0.     92.6
+    0.  ] nonzero 5 lasso agrees True
+   L1 of soft 1552.92 RSS 1388530.0
+ols RSS 1263986.0 TSS 2621009.0
+lam to keep only 1: 487.16 all zero above 909.37
+ridge z/(1+lam) lam=1 [-152.09    8.56 -454.69]
+=== P2-3 digits, Laplace smoothing and log-sum-exp
+shape (1797, 64) class sizes [178 182 177 183 181 182 181 179 174 180] max value 16.0
+class totals 56415.0 57007.0
+zero pixels class0 16 class1 12
+pixels zero in class 0 but not in 1: [16, 24, 55, 63]
+ pixel 3 count0 2331.0 count1 1676.0 theta0 a=0 0.041319 a=1 0.04129 theta1 a=0 0.0294 a=1 0.029384
+ pixel 20 count0 374.0 count1 2578.0 theta0 a=0 0.006629 a=1 0.00664 theta1 a=0 0.045223 a=1 0.045189
+ pixel 24 count0 0.0 count1 1.0 theta0 a=0 0.0 a=1 1.8e-05 theta1 a=0 1.8e-05 a=1 3.5e-05
+ pixel 36 count0 8.0 count1 2492.0 theta0 a=0 0.000142 a=1 0.000159 theta1 a=0 0.043714 a=1 0.043682
+ pixel 44 count0 273.0 count1 2441.0 theta0 a=0 0.004839 a=1 0.004851 theta1 a=0 0.042819 a=1 0.042789
+   pixel  count_0  count_1
+0      3     2331     1676
+1     20      374     2578
+2     24        0        1
+3     36        8     2492
+4     44      273     2441
+theta matches feature_log_prob_ True True
+images of 1 with ink in pixel 24 1 of 182
+train/test 1347 450
+alpha 1e-10 acc 0.9044
+alpha 0.01 acc 0.9044
+alpha 0.1 acc 0.9044
+alpha 1.0 acc 0.9044
+alpha 10.0 acc 0.9022
+alpha 100.0 acc 0.9
+joint log [[-1230.6 -1223.9 -1219.1 -1185.1 -1416.  -1326.8 -1338.2 -1471.6 -1251.9
+  -1181. ]] max -1181.05 LSE -1181.03 naive exp 0.0
+post [[0.     0.     0.     0.0163 0.     0.     0.     0.     0.     0.9837]] [[0.     0.     0.     0.0163 0.     0.     0.     0.     0.     0.9837]] pred [9] true 2
+=== P2-2 wine, covariance and eigenvectors
+total_phenols flavanoids (178, 13) [59 71 48]
+means 2.295 2.029 sd 0.626 0.999 r 0.8646
+S2 [[0.3917 0.5405]
+ [0.5405 0.9977]] eig [0.0751 1.3143]
+corr eig [0.1354 1.8646] 1-r 1+r 0.1354 1.8646
+   class   n  phenols_mean  phenols_sd  flav_mean  flav_sd      r
+0      0  59          2.84        0.34       2.98     0.40  0.804
+1      1  71          2.26        0.55       2.08     0.71  0.771
+2      2  48          1.68        0.36       0.78     0.29  0.239
+13 eig [4.706 2.497 1.446 0.919 0.853 0.642 0.551 0.348 0.289 0.251 0.226 0.169
+ 0.103] frac top2 0.5541 sum 13.0
+Gaussian class rule acc (train) 0.8371
+wine 0 [2.8  3.06] class 0
+ class 0 eucl 0.087 maha 0.503
+ class 1 eucl 1.119 maha 1.393
+ class 2 eucl 2.539 maha 7.875

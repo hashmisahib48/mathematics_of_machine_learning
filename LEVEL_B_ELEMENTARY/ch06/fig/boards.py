@@ -1,0 +1,51 @@
+"""The slates in the sidebar of Chapter 6: the small steps of the derivations."""
+import sys, os
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, '..', 'lib'))
+from slate import hang
+B = {
+ 'bGrad': [('h', 'Gradient of one term'),
+           ('t', 'Chain rule, Eq. 2.3-5, with $\\partial m_i/\\partial\\mathbf{w}=y_i\\mathbf{x}_i$:'),
+           ('m', r'$\nabla_{\mathbf{w}}L(m_i)=L^{\prime}(m_i)\,y_i\,\mathbf{x}_i$'),
+           ('t', 'and for the penalty'),
+           ('m', r'$\nabla_{\mathbf{w}}\,\frac{\alpha}{2}\sum_j w_j^2=\alpha\,\mathbf{w}$'),
+           ('t', 'Collect the terms in $\\mathbf{w}$: $\\mathbf{w}-\\eta\\alpha\\mathbf{w}=(1-\\eta\\alpha)\\mathbf{w}$.')],
+ 'bMH': [('h', 'Modified Huber at m = -1'),
+         ('t', 'Both pieces meet with equal value and slope:'),
+         ('m', r'$(1-m)^2=4=-4m$'),
+         ('m', r'$-2(1-m)=-4$'),
+         ('t', 'so the loss is convex with a continuous derivative.')],
+ 'bMean': [('h', 'Why a running mean'),
+           ('t', 'For $t=1$ the factor $1-1/t$ is 0, so $w_2=z_1$.'),
+           ('t', 'If $w_t=(z_1+\\cdots+z_{t-1})/(t-1)$, then'),
+           ('m', r'$w_{t+1}=\frac{z_1+\cdots+z_{t-1}}{t}+\frac{z_t}{t}$'),
+           ('t', 'which is the mean of $z_1,\\ldots,z_t$.')],
+ 'bAvg': [('h', 'Running average'),
+          ('t', 'With $k=t-a+1$ terms,'),
+          ('m', r'$k\,\bar{\mathbf{w}}_t=(k-1)\,\bar{\mathbf{w}}_{t-1}+\mathbf{w}_t$'),
+          ('t', 'Divide by $k$ and rearrange to Eq. 6.2-9; no past weights need be stored.')],
+ 'bExp': [('h', 'Expected loss'),
+          ('t', 'With probability $p$ the label is $+1$ (margin $f$), otherwise $-1$ (margin $-f$). For $-1\\leq f\\leq 1$ both losses are quadratic. Solve $g^{\\prime}=0$:'),
+          ('m', r'$-2p+2pf+2-2p+2f-2pf=0$'),
+          ('m', r'$2f=4p-2$')],
+ 'bPA': [('h', 'Substituting the step'),
+         ('t', 'Since $y_t^2=1$,'),
+         ('m', r'$y_t(\mathbf{w}_t+\tau y_t\mathbf{x}_t)^{\mathsf{T}}\mathbf{x}_t$'),
+         ('m', r'$=y_t\mathbf{w}_t^{\mathsf{T}}\mathbf{x}_t+\tau\Vert\mathbf{x}_t\Vert^2$'),
+         ('t', 'and $1-y_t\\mathbf{w}_t^{\\mathsf{T}}\\mathbf{x}_t=\\ell_t$ when $\\ell_t>0$.')],
+ 'bPA1': [('h', 'The two cases of PA-I'),
+          ('t', 'Inequality constraints, §2.8: a multiplier is zero unless its constraint is active.'),
+          ('t', 'If $\\xi>0$, then $\\lambda=0$ and $\\tau=C$.'),
+          ('t', 'If $\\xi=0$, the step must reach $\\ell=0$: $\\tau=\\ell_t/\\Vert\\mathbf{x}_t\\Vert^2$, allowed only when it is at most $C$.')],
+ 'bPA2': [('h', 'Solving for tau'),
+          ('t', 'Constraint active, with Eq. 6.2-13:'),
+          ('m', r'$\ell_t-\tau\Vert\mathbf{x}_t\Vert^2=\xi=\frac{\tau}{2C}$'),
+          ('m', r'$\ell_t=\tau\left(\Vert\mathbf{x}_t\Vert^2+\frac{1}{2C}\right)$')],
+ 'bHinge': [('h', 'Check of the minimum'),
+            ('t', 'Points 1–3 have margin 1. With multipliers $\\beta=(0.16,0,0.16)$ in $[0,1]$:'),
+            ('m', r'$\frac{1}{4}\sum_i\beta_iy_i\mathbf{x}_i=(0.08,\,0.04)$'),
+            ('m', r'$=\alpha\,\mathbf{w}, \quad \sum_i\beta_iy_i=0$'),
+            ('t', 'so zero is a subgradient of $E$ (§2.2).')],
+}
+if __name__ == '__main__':
+    for k, v in B.items():
+        hang('H3', v, os.path.join(HERE, 'png', k + '.png')); print(k)

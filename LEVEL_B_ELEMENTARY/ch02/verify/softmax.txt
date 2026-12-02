@@ -1,0 +1,6 @@
+p = [0.7054 0.2595 0.0351]  sum = 1.0
+LSE = 2.349  scipy: 2.349
+naive: [nan nan nan]
+trick: [0.7054 0.2595 0.0351] scipy: [0.7054 0.2595 0.0351]
+loss = 1.349  gradient = [ 0.7054 -0.7405  0.0351]
+finite-difference dLSE/dz = [0.7054 0.2595 0.0351]

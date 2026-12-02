@@ -1,0 +1,10 @@
+mse_path_ shape: (6, 100, 5)
+  l1_ratio=0.1   best CV MSE= 3049.4
+  l1_ratio=0.5   best CV MSE= 2931.8
+  l1_ratio=0.7   best CV MSE= 2931.5
+  l1_ratio=0.9   best CV MSE= 2930.5
+  l1_ratio=0.95  best CV MSE= 2928.2
+  l1_ratio=1.0   best CV MSE= 2918.7
+chosen alpha_, l1_ratio_: 1.142 1.0
+nonzero weights: 8 of 10
+test R^2: 0.356

@@ -1,0 +1,3 @@
+batch,rows,malignant_tumors,mean_radius_mean,mean_radius_variance
+1,0-284,145,17.029,9.764
+2,285-568,67,18.403,9.906

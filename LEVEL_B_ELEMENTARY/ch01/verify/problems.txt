@@ -1,0 +1,10 @@
+slate means 3.0 8.0 6.0 6.0
+P1-1 counts [59 71 48] means [[5.53, 1115.71], [3.09, 519.51], [7.4, 629.9]] sd (ddof=0) [  2.312 314.022] wine 100 [  3.3 710. ] class 1
+P1-1 raw distances [405.7 190.5  80.2] scaled [1.613 0.613 1.793]
+P1-2 weights ['age -0.5', 'sex -11.4', 'bmi 24.7', 'bp 15.4', 's1 -37.7', 's2 22.7', 's3 4.8', 's4 8.4', 's5 35.7', 's6 3.2'] intercept 152.1
+P1-2 L1 164.5 L2sq 4292.37
+P1-2 corr s1,s2 0.897
+P1-3 batch 1: n=145 mean=17.029 var=9.764
+P1-3 batch 2: n=67 mean=18.403 var=9.906
+P1-3 combined from table: mean=17.463 var=10.217; all malignant: mean=17.463 var=10.217 n=212
+P1-3 GaussianNB partial_fit theta, var, epsilon 17.4628 10.2173 0.0002984425578089664

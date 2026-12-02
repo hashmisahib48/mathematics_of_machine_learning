@@ -1,0 +1,5 @@
+hinge    max|dw| = 1.4e-13  epochs 39 39  t 22192 22192
+log_loss max|dw| = 7.9e-15  epochs 17 17  t 9674 9674
+Ex 6.4-2 pa1: [0.9 0.5]  sk [0.9 0.5]
+Ex 6.4-2 pa2: [0.6963 0.3911]  sk [0.6963 0.3911]
+PA-I cancer: ours - SGD 2.8e-16, SGD - deprecated 0.0e+00

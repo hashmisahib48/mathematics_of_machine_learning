@@ -1,0 +1,50 @@
+"""The blackboards in the sidebar of Chapter 3: the small steps of the derivations."""
+import sys, os
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, '..', 'lib'))
+from slate import hang
+B = {
+ 'bb1': [('h', 'The intercept'),
+         ('t', 'The penalty does not contain $b$, so'),
+         ('m', r'$\dfrac{\partial J}{\partial b}=-\dfrac{1}{n}\sum_i\left(y_i-\sum_j x_{ij}w_j-b\right)=0.$'),
+         ('t', 'Solved for $b$ this is Eq. 3.2-2. Substituted, each error becomes'),
+         ('m', r'$(y_i-\bar y)-\sum_j(x_{ij}-\bar x_j)\,w_j$'),
+         ('t', 'as in Level A, Eq. 3.2-10.')],
+ 'bb2': [('h', 'Expanding the square'),
+         ('m', r'$(\tilde y_i-w\tilde x_i)^2=\tilde y_i^{\,2}-2w\,\tilde x_i\tilde y_i+w^2\tilde x_i^{\,2}$'),
+         ('t', 'Sum over $i$ and divide by $2n$:'),
+         ('m', r'$\dfrac{1}{2n}\sum_i(\cdot)^2=\dfrac{s_{yy}}{2}-c\,w+\dfrac{s}{2}\,w^2$'),
+         ('t', 'and $c/s=S_{xy}/S_{xx}$, the least-squares slope of Level A.')],
+ 'bb3': [('h', 'From §2.2'),
+         ('t', 'Subgradients of $|w|$, Eq. 2.2-2:'),
+         ('m', r'$\partial|w|=\{\mathrm{sign}\,w\}\ (w\neq0),\quad [-1,1]\ (w=0)$'),
+         ('t', 'For a convex $J=f+\\alpha|w|$ with $f$ differentiable,'),
+         ('m', r'$\partial J(w)=f^{\,\prime}(w)+\alpha\,\partial|w|$'),
+         ('t', 'and $w^*$ is a minimum exactly when $0\\in\\partial J(w^*)$, Eq. 2.2-3.')],
+ 'bb4': [('h', 'One weight at a time'),
+         ('t', 'Separate the term $k=j$ from the sum:'),
+         ('m', r'$\tilde y_i-\sum_k\tilde x_{ik}w_k=r_i^{(j)}-\tilde x_{ij}w_j$'),
+         ('t', 'Only $\\alpha|w_j|$ of the penalty contains $w_j$; the other terms are constants.')],
+ 'bb5': [('h', 'Updating cheaply'),
+         ('t', 'The full residual and the partial residual differ by one term:'),
+         ('m', r'$r_i^{(j)}=r_i+\tilde x_{ij}\,w_j$'),
+         ('t', 'Multiply by $\\tilde x_{ij}$, sum and divide by $n$:'),
+         ('m', r'$\rho_j=\dfrac{1}{n}\sum_i\tilde x_{ij}r_i+s_j\,w_j$')],
+ 'bb6': [('h', 'Proof that D ≤ J'),
+         ('t', 'Put'),
+         ('m', r'$\tilde y_i=r_i+\sum_j\tilde x_{ij}w_j$'),
+         ('t', 'into $n(J-D)$:'),
+         ('m', r'$\frac{1}{2}\sum_i(r_i-v_i)^2+n\alpha\sum_j|w_j|-\sum_j w_j\sum_i\tilde x_{ij}v_i$'),
+         ('t', 'Since $|\\sum_i\\tilde{x}_{ij}v_i|\\leq{n}\\alpha$, the last sum is at most $n\\alpha\\sum_j|w_j|$, so'),
+         ('m', r'$n\,(J-D)\geq\frac{1}{2}\sum_i(r_i-v_i)^2\geq0.$')],
+ 'bb7': [('h', 'G = 0 at the minimum'),
+         ('t', 'At $\\mathbf{w}^*$ each coordinate satisfies Eq. 3.2-6:'),
+         ('m', r'$\frac{1}{n}\sum_i\tilde x_{ij}r_i=\alpha\,\mathrm{sign}\,w_j\ \ (w_j\neq0)$'),
+         ('t', 'and $|\\cdot|\\leq\\alpha$ when $w_j=0$. Then $\\theta=1$, $\\mathbf{v}=\\mathbf{r}$, and the slate above gives $G=0$.')],
+ 'bb8': [('h', 'Rate of convergence'),
+         ('t', 'While both weights are positive, one sweep gives'),
+         ('m', r'$w_2^{\rm new}-w_2^*=\dfrac{1.08^2}{5.84\,(0.56)}\,(w_2^{\rm old}-w_2^*)$'),
+         ('t', 'The factor 0.3567 is the squared correlation of the two features; the changes in the table shrink by it, 0.02738/0.07677 = 0.3567.')],
+}
+if __name__ == '__main__':
+    for k, v in B.items():
+        hang('H3', v, os.path.join(HERE, 'png', k + '.png')); print(k)

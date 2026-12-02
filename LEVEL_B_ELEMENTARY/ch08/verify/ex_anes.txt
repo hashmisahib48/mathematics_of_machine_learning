@@ -1,0 +1,8 @@
+test share voting Dole: 0.415
+1 features: accuracy 0.873, AUC 0.920
+2 features: accuracy 0.881, AUC 0.930
+4 features: accuracy 0.890, AUC 0.946
+6 features: accuracy 0.890, AUC 0.946
+P(PID | Clinton): [0.36  0.286 0.195 0.055 0.048 0.043 0.014]
+P(PID | Dole):    [0.013 0.017 0.017 0.03  0.182 0.341 0.401]
+voter z: P(Dole | z) = 0.165
