@@ -1,0 +1,6 @@
+round,feature,threshold,error,weight
+1,rate_marriage,3.5,0.2855,0.9173
+2,yrs_married,4.25,0.4171,0.3345
+3,religious,2.5,0.3974,0.4164
+4,yrs_married,1.5,0.4725,0.1102
+5,religious,2.5,0.4324,0.2722

@@ -1,0 +1,5 @@
+bootstrap SE of mean: 1.3098  sigma/sqrt(n): 1.3123
+Var of average: 0.4594  formula: 0.46
+round 1: split 3.5, leaves -3.00 +3.00, SSE 8.0
+round 2: split 4.5, leaves -0.50 +1.00, SSE 5.0
+F_2: [1.5 1.5 1.5 7.5 9.  9. ]  scikit-learn: [1.5 1.5 1.5 7.5 9.  9. ]

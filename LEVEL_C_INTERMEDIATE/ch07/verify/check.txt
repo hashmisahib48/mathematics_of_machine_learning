@@ -1,0 +1,9 @@
+12 points: DBSCAN 6 of 6 fits identical
+  AP, damping 0.5: 4 exemplars, 23/23 iterations, same: True
+  AP, damping 0.9: 3 exemplars, 50/50 iterations, same: True
+iris: DBSCAN 6 of 6 fits identical
+  AP, damping 0.5: 9 exemplars, 28/28 iterations, same: True
+  AP, damping 0.9: 7 exemplars, 52/52 iterations, same: True
+digits: DBSCAN 6 of 6 fits identical
+  AP, damping 0.5: 103 exemplars, 37/37 iterations, same: True
+  AP, damping 0.9: 104 exemplars, 92/92 iterations, same: True

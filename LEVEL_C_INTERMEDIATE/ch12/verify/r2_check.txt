@@ -1,0 +1,6 @@
+     linear nu=1.0 M=22/22 alpha diff 1.1e-16 predict diff 0.0e+00
+     linear nu=0.5 M=100/100 alpha diff 5.6e-17 predict diff 0.0e+00
+     square nu=1.0 M=100/100 alpha diff 4.4e-16 predict diff 0.0e+00
+     square nu=0.5 M=100/100 alpha diff 2.2e-16 predict diff 0.0e+00
+exponential nu=1.0 M=100/100 alpha diff 2.2e-16 predict diff 0.0e+00
+exponential nu=0.5 M=100/100 alpha diff 1.1e-16 predict diff 0.0e+00

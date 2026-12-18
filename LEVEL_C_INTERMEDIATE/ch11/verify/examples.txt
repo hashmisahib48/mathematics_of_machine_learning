@@ -1,0 +1,35 @@
+--- 11.4-1
+P(oob) n=20 0.3585 e^-1 0.3679 expected oob 7.170 in-bag distinct 12.830 never-oob B=10 0.0118
+B=  1 var 0.16100
+B= 10 var 0.08971
+B=100 var 0.08258
+limit 0.08179; ratio B=10 to single 0.557
+--- 11.4-2
+tree 1 counts [3 0 0 2 1 0] x in bag [np.int64(1), np.int64(1), np.int64(1), np.int64(4), np.int64(4), np.int64(5)] threshold 2.5 leaves [ 5.     15.3333]
+    s=2.5 SSE 0.667
+    s=4.5 SSE 120.000
+tree 2 counts [0 1 2 0 3 0] x in bag [np.int64(2), np.int64(3), np.int64(3), np.int64(5), np.int64(5), np.int64(5)] threshold 4.0 leaves [ 6.6667 16.    ]
+    s=2.5 SSE 97.200
+    s=4.0 SSE 0.667
+tree 3 counts [2 1 1 1 0 1] x in bag [np.int64(1), np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(6)] threshold 3.5 leaves [ 5.75 16.5 ]
+    s=1.5 SSE 105.000
+    s=2.5 SSE 65.333
+    s=3.5 SSE 7.250
+    s=5.0 SSE 71.200
+oob prediction [ 6.6667  5.     15.3333  6.6667 16.5    15.6667] residuals [-1.6667  1.     -8.3333  8.3333 -0.5     2.3333]
+oob MSE 24.7269  var y 27.8056  oob R2 0.1107 sklearn 0.1107
+bagged predictions at 2, 3.5 and training [5.80555556 9.25      ] [ 5.8056  5.8056  9.25   12.8333 15.9444 15.9444] train R2 0.9121
+fractions 46/3 20/3 23/4 [15.666666666666666]
+--- 11.4-3  Level A points A-H
+root gini 0.46875
+thresholds 5.34 4.1 x1 split (np.float64(0.4375), 'ABCD') x2 split (np.float64(0.1875), 'ACEH')
+best x1 alone (RF with m=1 drawing x1): (np.float64(0.3), 4)
+CART best x2<=4.5 (np.float64(0.1875), 'ACEH')
+decrease extra 0.28125  P(x2 threshold in [4,5), same partition) = 0.16666666666666666
+  x2<=2.01 (np.float64(0.375), 'CE')
+  x2<=3.01 (np.float64(0.375), 'CE')
+  x2<=4.00 (np.float64(0.1875), 'ACEH')
+  x2<=5.00 (np.float64(0.3666666666666666), 'ACEGH')
+  x2<=6.00 (np.float64(0.3666666666666666), 'ACEGH')
+  x2<=6.99 (np.float64(0.4583333333333333), 'ACDEGH')
+  x2<=7.99 (np.float64(0.35714285714285715), 'ABCDEGH')

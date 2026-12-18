@@ -1,0 +1,65 @@
+longley (16, 6) ['GNPDEFL', 'GNP', 'UNEMP', 'ARMED', 'POP', 'YEAR'] years 1947 1962
+R
+         GNPDEFL    GNP  UNEMP  ARMED    POP   YEAR
+GNPDEFL    1.000  0.992  0.621  0.465  0.979  0.991
+GNP        0.992  1.000  0.604  0.446  0.991  0.995
+UNEMP      0.621  0.604  1.000 -0.177  0.687  0.668
+ARMED      0.465  0.446 -0.177  1.000  0.364  0.417
+POP        0.979  0.991  0.687  0.364  1.000  0.994
+YEAR       0.991  0.995  0.668  0.417  0.994  1.000
+eig R [4.6034e+00 1.1753e+00 2.0340e-01 1.4900e-02 2.6000e-03 4.0000e-04] sum 6.0 ratio [7.672e-01 1.959e-01 3.390e-02 2.500e-03 4.000e-04 1.000e-04] cum [0.7672 0.9631 0.997  0.9995 0.9999 1.    ]
+sqrt(l1/l6) 110.5 cond Z 110.5
+v6 {'GNPDEFL': np.float64(-0.135), 'GNP': np.float64(0.818), 'UNEMP': np.float64(0.107), 'ARMED': np.float64(0.018), 'POP': np.float64(-0.312), 'YEAR': np.float64(-0.45)}
+sklearn ev [4.9103e+00 1.2537e+00 2.1700e-01 1.5900e-02 2.7000e-03 4.0000e-04] ratio to eig R [1.0667 1.0667 1.0667 1.0667 1.0667 1.0667] 16/15 1.0667
+loadings PC1 {'GNPDEFL': np.float64(0.462), 'GNP': np.float64(0.462), 'UNEMP': np.float64(0.321), 'ARMED': np.float64(0.202), 'POP': np.float64(0.462), 'YEAR': np.float64(0.465)}
+loadings PC2 {'GNPDEFL': np.float64(0.058), 'GNP': np.float64(0.053), 'UNEMP': np.float64(-0.596), 'ARMED': np.float64(0.798), 'POP': np.float64(-0.046), 'YEAR': np.float64(0.001)}
+PCR k 1 LOO RMSE 1124.6
+PCR k 2 LOO RMSE 1075.6
+PCR k 3 LOO RMSE 504.0
+PCR k 4 LOO RMSE 610.5
+PCR k 5 LOO RMSE 438.2
+PCR k 6 LOO RMSE 424.8
+OLS LOO RMSE 424.8
+TOTEMP mean, sd 65317.0 3512.0
+linnerud means [9.45, 145.55, 70.3, 178.6, 35.4, 56.1]
+sd [5.29, 62.57, 51.28, 24.69, 3.2, 7.21]
+min [1.0, 50.0, 25.0, 138.0, 31.0, 46.0] max [17.0, 251.0, 250.0, 247.0, 46.0, 74.0]
+R exercises
+        Chins  Situps  Jumps
+Chins   1.000   0.696  0.496
+Situps  0.696   1.000  0.669
+Jumps   0.496   0.669  1.000
+Rv [1.2644 1.3755 1.2433] quotients [2.246 2.244 2.244] vTRv 2.244 ratio 0.748
+eig R exercises [2.2444 0.505  0.2505] [0.7481 0.1683 0.0835]
+raw exercise ratio [0.8408 0.157  0.0022] v1 [0.048 0.801 0.596]
+six ratio [0.5416 0.2091 0.122  0.0775 0.0392 0.0106]
+PC1 {'Chins': np.float64(0.431), 'Situps': np.float64(0.486), 'Jumps': np.float64(0.328), 'Weight': np.float64(-0.436), 'Waist': np.float64(-0.478), 'Pulse': np.float64(0.228)}
+PC2 {'Chins': np.float64(0.274), 'Situps': np.float64(0.266), 'Jumps': np.float64(0.581), 'Weight': np.float64(0.383), 'Waist': np.float64(0.32), 'Pulse': np.float64(-0.517)}
+whitened = Mahalanobis True
+farthest men [10, 9, 14] [14.19 13.05 12.27]
+IPCA batch 5 [3.404  1.2262] PCA [3.4205 1.3206]
+IPCA batch 10 [3.4058 1.284 ] PCA [3.4205 1.3206]
+bc counts [212 357] ['malignant', 'benign']
+bc ratio 1-6 [0.4427 0.1897 0.0939 0.066  0.055  0.0402] cum [0.4427 0.6324 0.7264 0.7924 0.8473 0.8876 0.9101 0.926  0.9399 0.9516]
+bc raw ratio [0.982  0.0162] worst area 0.8521
+sd mean area, worst area 351.9 569.4
+whiten False {1: np.float64(0.9121), 2: np.float64(0.9578), 3: np.float64(0.9491), 5: np.float64(0.9736), 7: np.float64(0.9684), 10: np.float64(0.9807), 20: np.float64(0.9772), 30: np.float64(0.9789)}
+whiten True {1: np.float64(0.9121), 2: np.float64(0.9438), 3: np.float64(0.9543), 5: np.float64(0.9701), 7: np.float64(0.9701), 10: np.float64(0.9701), 20: np.float64(0.9666), 30: np.float64(0.9561)}
+no PCA 0.9789
+IPCA 100 [13.303  5.698  2.796  1.914  1.298] PCA [13.305  5.701  2.823  1.984  1.652]
+TSVD on standardized vs PCA max |diff| of |components| True sv [86.932 56.907 40.043 33.571 30.629]
+bc k=6 mse per entry 0.1124 1-cum6 0.1124
+bc mle k 29 Kaiser 6
+longley PC2 scores range years {1947: np.float64(-0.78), 1948: np.float64(-0.88), 1949: np.float64(-1.59), 1950: np.float64(-1.32), 1951: np.float64(1.28), 1952: np.float64(1.99), 1953: np.float64(1.97), 1954: np.float64(0.61), 1955: np.float64(0.72), 1956: np.float64(0.57), 1957: np.float64(0.44), 1958: np.float64(-0.89), 1959: np.float64(-0.4), 1960: np.float64(-0.52), 1961: np.float64(-1.02), 1962: np.float64(-0.18)}
+linnerud six raw ratio [0.7804 0.1544] v1 {'Chins': np.float64(0.048), 'Situps': np.float64(0.796), 'Jumps': np.float64(0.582), 'Weight': np.float64(-0.154), 'Waist': np.float64(-0.023), 'Pulse': np.float64(0.018)}
+bc solver full [0.4427 0.1897 0.0939 0.066  0.055 ]
+bc solver covariance_eigh [0.4427 0.1897 0.0939 0.066  0.055 ]
+bc solver arpack [0.4427 0.1897 0.0939 0.066  0.055 ]
+bc solver randomized [0.4427 0.1897 0.0939 0.066  0.055 ]
+bc auto -> covariance_eigh
+linnerud without man 10 ratios [0.5155 0.2253] with [0.5416 0.2091]
+PCR k=3 weights on standardized features {'GNPDEFL': np.float64(990.0), 'GNP': np.float64(1220.0), 'UNEMP': np.float64(-1051.0), 'ARMED': np.float64(-403.0), 'POP': np.float64(1036.0), 'YEAR': np.float64(936.0)}
+OLS weights {'GNPDEFL': np.float64(157.0), 'GNP': np.float64(-3447.0), 'UNEMP': np.float64(-1828.0), 'ARMED': np.float64(-696.0), 'POP': np.float64(-344.0), 'YEAR': np.float64(8432.0)}
+bc TSVD vs PCA unscaled first component angle deg 5.09 TSVD v1 vs mean angle 1.81 TSVD ratios [0.9744 0.0217]
+mean worst area 880.6 mean area 654.9
+Longley vTRv GNP-YEAR 0.00473 rounded table 0.005 lambda6 0.000377

@@ -1,0 +1,13 @@
+1 true logc -0.241564 sk -0.241564 ratio sk/true integrates 1.000000
+2 true logc -0.373989 sk -1.386294 ratio sk/true integrates 0.363380
+3 true logc -0.415709 sk -0.415709 ratio sk/true integrates 1.000000
+4 true logc -0.380003 sk nan ratio sk/true integrates nan
+5 true logc -0.276853 sk -0.276853 ratio sk/true integrates 1.000000
+6 true logc -0.114016 sk -5.516700 ratio sk/true integrates 0.004504
+7 true logc 0.102319 sk 0.102319 ratio sk/true integrates 1.000000
+8 true logc 0.367104 sk nan ratio sk/true integrates nan
+2-D grid integral 0.3633802102299797
+dblquad 0.3633802275551909
+3 [-0.45318547]
+4 [nan]
+6 [-5.59262378]

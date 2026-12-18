@@ -1,0 +1,6 @@
+round,feature,threshold,error,weight
+1,proline,755.0,0.3034,1.5244
+2,flavanoids,1.575,0.2252,1.9287
+3,flavanoids,2.31,0.2263,1.9223
+4,color_intensity,3.82,0.1811,2.2023
+5,hue,0.895,0.2135,1.9969

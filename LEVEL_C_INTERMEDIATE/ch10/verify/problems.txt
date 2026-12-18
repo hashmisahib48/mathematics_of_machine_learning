@@ -1,0 +1,100 @@
+===== 10-1 sunspots
+ year  sunspots  dual_coef
+ 2003      63.7     21.438
+ 2004      40.4     13.773
+ 2005      29.8     11.238
+ 2006      15.2      4.924
+ 2007       7.5      2.569
+ 2008       2.9      0.932
+n 309 mean 49.75 train R2 0.6539
+(a) k(2009, 2008..2006) [3.679e-01 1.830e-02 1.000e-04]
+f(2009) by table 0.3905  f(2010) 0.0174
+    sklearn f(2009..2012) [3.904e-01 1.740e-02 1.000e-04 0.000e+00] fitted 2006-08 [10.276  4.931  1.968] [10.276  4.931  1.968]
+(b) centred f(2009..2015) [41.91 49.37 49.75 49.75 49.75 49.75 49.75]
+(c)  gamma  lam  KFold  TimeSeries
+    1 0.01 0.699 -0.068
+    1 0.1 0.662 -0.070
+    1 1 0.422 -0.077
+    1 10 0.074 -0.087
+    0.1 0.01 0.923 -0.034
+    0.1 0.1 0.893 -0.032
+    0.1 1 0.726 -0.043
+    0.1 10 0.227 -0.077
+    0.03 0.01 0.848 -0.416
+    0.03 0.1 0.766 -0.203
+    0.03 1 0.369 -0.084
+    0.03 10 0.098 -0.081
+    0.01 0.01 0.147 -4.988
+    0.01 0.1 -0.085 -0.751
+    0.01 1 -0.048 -0.117
+    0.01 10 0.051 -0.074
+(d) gamma 0.1 weights at 1, 3, 5.5, 11 years [0.9048 0.4066 0.0486 0.    ]
+(e) KRR g.1 l.01 nonzero 309 train MAE 3.57
+    SVR eps 2 nSV 251 MAE 4.54
+    SVR eps 5 nSV 174 MAE 5.58
+    SVR eps 10 nSV 126 MAE 7.82
+(f) own vs sklearn dual 2.1e-14 pred 2.8e-14
+===== 10-2 strikes
+ strike  duration    iprod
+      1       7.0  0.01138
+      8     130.0  0.01138
+     21     104.0 -0.03957
+     34       1.0  0.06450
+     46      33.0  0.06450
+     61      42.0 -0.00700
+n 62 mean 42.66 sd(pop) 45.48 median 27.0 max 216
+(a) scott 0.4380 silverman 0.4640  days 19.92 21.10
+(b) six: mass below 0, h=20: 0.1518  terms [0.3632 0.     0.     0.4801 0.0495 0.0179]
+    tophat h=10 at 10: count 2 density 0.0167 sklearn 0.0167
+(c) scott h days 19.92 mass<0 0.1594
+(c) silverman h days 21.10 mass<0 0.1657
+(d) gaussian best h 18.0 score -31.61 finite grid points 30
+(d) tophat best h 2.0 score -inf finite grid points 0
+(d) epanechnikov best h 2.0 score -inf finite grid points 0
+(d) exponential best h 10.0 score -31.12 finite grid points 30
+(d) linear best h 2.0 score -inf finite grid points 0
+(d) cosine best h 2.0 score -inf finite grid points 0
+(e) log h 0.45  CV loglik in days: log-KDE -29.71 plain(h=18) -31.61
+(f) quantiles 10 25 50 75 90 data [  3.   10.2  27.   51.2 113. ] sample [  2.7   9.3  27.7  65.5 129.8]
+===== 10-3 statecrime
+               state  poverty  murder  log_density
+District of Columbia     18.4    24.2       -4.459
+         Mississippi     21.9     6.9       -4.207
+           Louisiana     17.3    12.3       -4.038
+            Maryland      9.1     7.7       -3.884
+          Washington     12.3     2.8       -1.743
+means 13.855 4.900 sd(pop) 3.080 3.610
+(a) scott 0.5193 silverman 0.5193 0.5192840348920033
+(b) z DC [1.476 5.346] self contribution 0.01157 log -4.459 total 0.01157
+(c) lowest LOO [('District of Columbia', np.float64(-24.82)), ('Mississippi', np.float64(-5.69)), ('Louisiana', np.float64(-5.09)), ('Maryland', np.float64(-4.69)), ('New Mexico', np.float64(-3.86))]
+    lowest in-sample [('District of Columbia', np.float64(-4.46)), ('Mississippi', np.float64(-4.21)), ('Louisiana', np.float64(-4.04)), ('Maryland', np.float64(-3.88)), ('New Mexico', np.float64(-3.43))]
+(d) LS 1.501
+    KRR 0.01 0.1 1.543
+    KRR 0.01 0.3 1.524
+    KRR 0.01 1 1.545
+    KRR 0.01 3 1.727
+    KRR 0.03 0.1 1.550
+    KRR 0.03 0.3 1.549
+    KRR 0.03 1 1.533
+    KRR 0.03 3 1.614
+    KRR 0.1 0.1 1.604
+    KRR 0.1 0.3 1.522
+    KRR 0.1 1 1.483
+    KRR 0.1 3 1.568
+    KRR 0.3 0.1 1.657
+    KRR 0.3 0.3 1.589
+    KRR 0.3 1 1.552
+    KRR 0.3 3 1.617
+    best (np.float64(1.4828908244301322), 0.1, 1)
+    without DC: LS 1.236 KRR(best) 1.110
+(e) alpha = zres/lam 7.216449660063518e-16
+    largest |alpha| [('District of Columbia', np.float64(2.657)), ('Louisiana', np.float64(1.174)), ('Illinois', np.float64(0.859)), ('Maryland', np.float64(0.781))]
+    SVR C=10 eps=1 nSV 26 DC SV True
+(10-3 g) DC LOO by bandwidth
+   h 0.25 DC loo -90.92 rank 1 second lowest Mississippi -11.30
+   h 0.5 DC loo -26.35 rank 1 second lowest Mississippi -5.84
+   h 1.0 DC loo -11.13 rank 1 second lowest Mississippi -4.25
+(10-1 g) laplacian vs rbf, gamma 0.1, lam 0.01, 10-fold
+    rbf 0.923
+    laplacian 0.835
+memory of the distance array, digits m=n=1797, d=64: 1.65e+09 bytes

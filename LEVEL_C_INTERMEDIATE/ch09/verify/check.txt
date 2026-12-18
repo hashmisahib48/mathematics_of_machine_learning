@@ -1,0 +1,5 @@
+XOR [2 3 0 1] [[-0.125 -0.125  0.125  0.125]] [0.]
+tumors SVs 119 same support_: True
+  max |d dual_coef_| 8.0e-06  |d f(x)| 7.2e-07
+diabetes SVs 367 same support_: True
+  max |d dual_coef_| 5.8e-04  |d f(x)| 3.2e-05

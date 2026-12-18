@@ -1,0 +1,10 @@
+quantity,value
+mean_y,152.13
+median_y,140.5
+sd_y_divisor_n,77.006
+mean_ln_y,4.8813
+tree_sigma2_patient0,5330
+tree_rho_patient0,0.068
+stump_threshold_bmi,27.25
+leaf_left_277,-31.357
+leaf_right_165,52.642

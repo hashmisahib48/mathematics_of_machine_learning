@@ -1,0 +1,12 @@
+wine (178, 13) [59 71 48] alcohol range 11.03 14.83
+split 133 45 one test wine 0.022 test counts [15 18 12]
+wine 0 cultivar 0 wine 60 cultivar 1
+batches [45, 45, 44, 44]
+elastic net lambda1 lambda2 0.025 0.025
+LassoCV alphas default 100
+AdaBoost default learner 1 n_estimators 50
+slate 1.0 0.3 1.3
+preview share PC1+PC2 0.554
+cancer (569, 30) malignant 212 benign 357
+diabetes (442, 10)
+feature 1, 10: malic_acid hue

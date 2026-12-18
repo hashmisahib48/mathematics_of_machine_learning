@@ -1,0 +1,38 @@
+== breast cancer (569, 30) [212 357]
+C=0.001 nSV=252 bounded=248 free=4 width=5.626 trainerr=0.0562 cv=0.9420 ||w||=0.355
+C=0.01 nSV=118 bounded=110 free=8 width=2.753 trainerr=0.0246 cv=0.9631 ||w||=0.727
+C=0.1 nSV=60 bounded=49 free=11 width=1.351 trainerr=0.0141 cv=0.9772 ||w||=1.480
+C=1 nSV=40 bounded=23 free=17 width=0.652 trainerr=0.0123 cv=0.9736 ||w||=3.067
+C=10 nSV=37 bounded=13 free=24 width=0.251 trainerr=0.0088 cv=0.9666 ||w||=7.974
+C=100 nSV=31 bounded=8 free=23 width=0.096 trainerr=0.0035 cv=0.9613 ||w||=20.900
+LinearSVC default 0.9701
+LinearSVC hinge 0.9736
+LinearSVC C=0.1 0.9754
+logistic 0.9772
+LinearSVC default n_iter_ 9 dual chosen False
+SGD alpha 0.017574692442882248 cos 0.9999 norm ratio 1.0073 b 0.2219 0.2166 agree 1.0
+SGD alpha 0.017574692442882248 cos 0.9999 norm ratio 1.0077 b 0.2176 0.2166 agree 1.0
+SGD alpha 0.017574692442882248 cos 0.9998 norm ratio 1.0077 b 0.2172 0.2166 agree 1.0
+primal obj SVC 4.3475 SGD 4.3502
+== iris
+LinearSVC ovr 0.92
+SVC ovo 0.9667
+LDA 0.98
+LinearSVC coef shape (3, 4) train acc 0.9466666666666667 SVC coef shape (3, 4) n_support [ 2 15 12] train 0.9666666666666667
+LinearSVC ovr train errors per class problem [np.float64(0.0), np.float64(0.26), np.float64(0.02)]
+setosa hard margin w [[-1.2941 -0.8235]] b [3.7882] SV [98 44] [[3.  1.1]
+ [1.9 0.4]] width 1.3038 alpha [[-1.1765  1.1765]]
+== wine
+LinearSVC 0.9889
+LinearSVC C=0.01 0.983
+SVC 0.9552
+LinearSVC l1 0.9889
+l1 C=0.1 nonzero per class [7 9 6] cv 0.9833
+ class 0 ['alcohol', 'malic_acid', 'ash', 'alcalinity_of_ash', 'flavanoids', 'od280/od315_of_diluted_wines', 'proline']
+ class 1 ['alcohol', 'malic_acid', 'ash', 'alcalinity_of_ash', 'flavanoids', 'proanthocyanins', 'color_intensity', 'hue', 'proline']
+ class 2 ['malic_acid', 'ash', 'flavanoids', 'color_intensity', 'hue', 'od280/od315_of_diluted_wines']
+dual auto l1: False hinge: True
+wine C=0.01 s 1 intercepts [-0.2577 -0.1845 -0.3705]
+wine C=0.01 s 10 intercepts [-0.3909 -0.2727 -0.5987]
+wine C=0.01 s 100 intercepts [-0.3933 -0.2741 -0.6045]
+wine SVC C=0.01 ovo intercepts [-0.2237  0.1828  0.4209]

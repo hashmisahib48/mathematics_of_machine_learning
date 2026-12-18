@@ -1,0 +1,4 @@
+estimator,w1,w2,b
+Perceptron,-3.352,-0.368,0.0
+LogisticRegression,-3.962,-1.221,0.707
+SVC,-2.658,-0.725,0.384

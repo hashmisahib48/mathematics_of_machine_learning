@@ -1,0 +1,39 @@
+--- diabetes
+LS 0.484
+KRR rbf default raw y 0.382
+KRR rbf default centred y 0.458
+KRR grid {'regressor__kernelridge__alpha': 0.3, 'regressor__kernelridge__gamma': 0.01} 0.496
+[[0.485 0.493 0.492 0.458 0.379]
+ [0.472 0.488 0.496 0.481 0.43 ]
+ [0.413 0.47  0.492 0.493 0.458]
+ [0.297 0.41  0.472 0.489 0.463]
+ [0.147 0.278 0.398 0.45  0.426]
+ [0.055 0.141 0.269 0.351 0.326]]
+SVR grid {'svr__C': 30, 'svr__epsilon': 20, 'svr__gamma': 0.03} 0.496 nSV 321
+ridge {'ridge__alpha': 1} 0.484
+KRR nonzero 442 of 442
+--- nile
+n 100 mean 919.4 sd0 168.4 sd1 169.2
+scott h std 0.3981 h data 67.0
+silverman h std 0.4217 h data 71.0
+CV bw {'bandwidth': np.float64(85.0)} score -65.64
+LOO best h 85.0 loglik -656.00
+before 1899 n=28 mean 1097.8; after n=72 mean 850.0
+h 25.0 modes [ 456.  835. 1143. 1370.]
+h 71.0 modes [834.]
+h 150.0 modes [877.]
+nile KRR alpha 1 gamma 1 f(1871..1970 sel) [1087. 1042.  975.  965.  858.  866.] R2 0.367
+nile KRR alpha 1 gamma 10 f(1871..1970 sel) [1073. 1103. 1009.  971.  845.  798.] R2 0.484
+nile KRR alpha 0.1 gamma 30 f(1871..1970 sel) [1108. 1105.  992.  912.  808.  730.] R2 0.639
+--- digits KDE classifier
+KDE clf h 1 sklearn 0.4953 exact 0.9878
+KDE clf h 2 sklearn 0.7307 exact 0.9878
+KDE clf h 3 sklearn 0.9688 exact 0.9872
+KDE clf h 4 sklearn 0.9872 exact 0.9872
+KDE clf h 6 sklearn 0.9883 exact 0.9883
+KDE clf h 8 sklearn 0.9861 exact 0.9861
+digits 3 at 0s h 1 max overestimate 957.7 min -3.1e+02 exact range -1079 -449
+digits 3 at 0s h 2 max overestimate 201.2 min -4e-13 exact range -362 -205
+digits 3 at 0s h 4 max overestimate 23.1 min -5.7e-14 exact range -216 -177
+digits 3 at 0s h 8 max overestimate 0.0 min 0 exact range -211 -203
+GaussianNB 0.8403

@@ -1,0 +1,8 @@
+n = 7, biggest_inertia: same labels for 9 of 10
+n = 7, largest_cluster: same labels for 9 of 10
+n = 1797, biggest_inertia: same labels for 10 of 10
+n = 1797, largest_cluster: same labels for 10 of 10
+k-means++ seeds equal in 20 of 20 runs
+b = 100, seed 0: steps 44 44, max|dc| 0e+00, same labels True
+b = 100, seed 1: steps 64 64, max|dc| 0e+00, same labels True
+b = 100, seed 2: steps 33 33, max|dc| 0e+00, same labels True

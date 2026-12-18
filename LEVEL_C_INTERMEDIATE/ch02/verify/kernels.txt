@@ -1,0 +1,7 @@
+RBF: True [1.     0.3679 0.0183]
+sigmoid: True
+linear   eigenvalues [0. 4. 6.]
+RBF      eigenvalues [0.4888 0.9817 1.5295]
+sigmoid  eigenvalues [-0.6114  1.6065  1.7566]
+a^T S a = -1.8179
+squared distance, features: 1.9634  input: 8.0

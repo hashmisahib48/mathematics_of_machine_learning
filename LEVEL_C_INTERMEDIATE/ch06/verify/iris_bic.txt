@@ -1,0 +1,9 @@
+K              1      2      3      4      5      6
+full       830.0  574.0  580.8  621.8  648.3  692.5
+tied       830.0  688.1  633.0  591.4  604.9  600.7
+diag      1522.1  857.6  744.6  705.1  700.9  696.9
+spherical 1804.1 1012.2  853.8  783.8  747.0  705.8
+full      K=3  ARI 0.904  sizes [45 50 55]  n_iter 23
+tied      K=3  ARI 0.941  sizes [50 51 49]  n_iter 26
+diag      K=3  ARI 0.759  sizes [64 50 36]  n_iter 8
+spherical K=3  ARI 0.730  sizes [62 50 38]  n_iter 4

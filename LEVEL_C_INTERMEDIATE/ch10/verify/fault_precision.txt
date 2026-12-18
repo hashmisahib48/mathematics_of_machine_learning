@@ -1,0 +1,72 @@
+h=1 kd_tree   bf=True  leaf=   1 max+       958 min      -375
+h=1 kd_tree   bf=True  leaf=  40 max+       958 min      -307
+h=1 kd_tree   bf=True  leaf=1000 max+  2.27e-13 min -1.14e-13
+h=1 kd_tree   bf=False leaf=   1 max+       958 min       -77
+h=1 kd_tree   bf=False leaf=  40 max+       958 min       -77
+h=1 kd_tree   bf=False leaf=1000 max+  2.27e-13 min -1.14e-13
+h=1 ball_tree bf=True  leaf=   1 max+       931 min      -448
+h=1 ball_tree bf=True  leaf=  40 max+       931 min      -388
+h=1 ball_tree bf=True  leaf=1000 max+  2.27e-13 min -1.14e-13
+h=1 ball_tree bf=False leaf=   1 max+       931 min -1.14e-13
+h=1 ball_tree bf=False leaf=  40 max+       931 min -1.14e-13
+h=1 ball_tree bf=False leaf=1000 max+  2.27e-13 min -1.14e-13
+h=2 kd_tree   bf=True  leaf=   1 max+       201 min     -83.5
+h=2 kd_tree   bf=True  leaf=  40 max+       201 min -3.98e-13
+h=2 kd_tree   bf=True  leaf=1000 max+  5.68e-14 min -5.68e-14
+h=2 kd_tree   bf=False leaf=   1 max+       201 min -5.68e-14
+h=2 kd_tree   bf=False leaf=  40 max+       201 min -5.68e-14
+h=2 kd_tree   bf=False leaf=1000 max+  5.68e-14 min -5.68e-14
+h=2 ball_tree bf=True  leaf=   1 max+       215 min     -95.9
+h=2 ball_tree bf=True  leaf=  40 max+       215 min -5.68e-14
+h=2 ball_tree bf=True  leaf=1000 max+  5.68e-14 min -5.68e-14
+h=2 ball_tree bf=False leaf=   1 max+       215 min -5.68e-14
+h=2 ball_tree bf=False leaf=  40 max+       215 min -5.68e-14
+h=2 ball_tree bf=False leaf=1000 max+  5.68e-14 min -5.68e-14
+h=3 kd_tree   bf=True  leaf=   1 max+      77.2 min     -41.6
+h=3 kd_tree   bf=True  leaf=  40 max+      77.2 min -5.68e-14
+h=3 kd_tree   bf=True  leaf=1000 max+  8.53e-14 min -5.68e-14
+h=3 kd_tree   bf=False leaf=   1 max+      76.9 min -5.68e-14
+h=3 kd_tree   bf=False leaf=  40 max+      77.2 min -5.68e-14
+h=3 kd_tree   bf=False leaf=1000 max+  8.53e-14 min -5.68e-14
+h=3 ball_tree bf=True  leaf=   1 max+      72.7 min     -49.4
+h=3 ball_tree bf=True  leaf=  40 max+      72.7 min -5.68e-14
+h=3 ball_tree bf=True  leaf=1000 max+  8.53e-14 min -5.68e-14
+h=3 ball_tree bf=False leaf=   1 max+      72.6 min -5.68e-14
+h=3 ball_tree bf=False leaf=  40 max+      72.8 min -5.68e-14
+h=3 ball_tree bf=False leaf=1000 max+  8.53e-14 min -5.68e-14
+h=4 kd_tree   bf=True  leaf=   1 max+      23.5 min     -23.2
+h=4 kd_tree   bf=True  leaf=  40 max+      23.1 min -5.68e-14
+h=4 kd_tree   bf=True  leaf=1000 max+  8.53e-14 min -5.68e-14
+h=4 kd_tree   bf=False leaf=   1 max+      22.8 min -5.68e-14
+h=4 kd_tree   bf=False leaf=  40 max+      23.5 min -5.68e-14
+h=4 kd_tree   bf=False leaf=1000 max+  8.53e-14 min -5.68e-14
+h=4 ball_tree bf=True  leaf=   1 max+      25.2 min     -7.16
+h=4 ball_tree bf=True  leaf=  40 max+      25.2 min -2.84e-14
+h=4 ball_tree bf=True  leaf=1000 max+  8.53e-14 min -5.68e-14
+h=4 ball_tree bf=False leaf=   1 max+      21.1 min -5.68e-14
+h=4 ball_tree bf=False leaf=  40 max+      25.3 min -5.68e-14
+h=4 ball_tree bf=False leaf=1000 max+  8.53e-14 min -5.68e-14
+h=6 kd_tree   bf=True  leaf=   1 max+   0.00132 min -2.04e-05
+h=6 kd_tree   bf=True  leaf=  40 max+   0.00122 min -5.68e-14
+h=6 kd_tree   bf=True  leaf=1000 max+  5.68e-14 min -5.68e-14
+h=6 kd_tree   bf=False leaf=   1 max+  0.000299 min -5.68e-14
+h=6 kd_tree   bf=False leaf=  40 max+   0.00108 min -2.84e-14
+h=6 kd_tree   bf=False leaf=1000 max+  5.68e-14 min -5.68e-14
+h=6 ball_tree bf=True  leaf=   1 max+   0.00446 min -3.55e-09
+h=6 ball_tree bf=True  leaf=  40 max+   0.00703 min -2.84e-14
+h=6 ball_tree bf=True  leaf=1000 max+  5.68e-14 min -5.68e-14
+h=6 ball_tree bf=False leaf=   1 max+   0.00013 min -5.68e-14
+h=6 ball_tree bf=False leaf=  40 max+   0.00813 min -5.68e-14
+h=6 ball_tree bf=False leaf=1000 max+  5.68e-14 min -5.68e-14
+h=8 kd_tree   bf=True  leaf=   1 max+  1.16e-08 min         0
+h=8 kd_tree   bf=True  leaf=  40 max+  4.55e-09 min         0
+h=8 kd_tree   bf=True  leaf=1000 max+  5.68e-14 min         0
+h=8 kd_tree   bf=False leaf=   1 max+  1.01e-08 min         0
+h=8 kd_tree   bf=False leaf=  40 max+  5.76e-09 min         0
+h=8 kd_tree   bf=False leaf=1000 max+  5.68e-14 min         0
+h=8 ball_tree bf=True  leaf=   1 max+  2.25e-08 min         0
+h=8 ball_tree bf=True  leaf=  40 max+  1.27e-08 min         0
+h=8 ball_tree bf=True  leaf=1000 max+  5.68e-14 min         0
+h=8 ball_tree bf=False leaf=   1 max+  7.23e-08 min -2.84e-14
+h=8 ball_tree bf=False leaf=  40 max+  1.04e-08 min         0
+h=8 ball_tree bf=False leaf=1000 max+  5.68e-14 min         0

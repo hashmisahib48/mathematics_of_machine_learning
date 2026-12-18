@@ -1,0 +1,7 @@
+tumor,radius,concave,n,diagnosis
+172,0.38,1.57,2,malignant
+17,0.57,1.39,6,malignant
+22,0.34,1.25,12,malignant
+430,0.22,1.24,12,malignant
+257,0.34,1.94,2,malignant
+351,0.46,1.94,2,malignant

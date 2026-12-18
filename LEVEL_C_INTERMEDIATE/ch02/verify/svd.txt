@@ -1,0 +1,6 @@
+d = [2.4495 2.    ]  shapes (3, 2) (2, 2)
+U^T U = I: True  X = U D V^T: True
+eigenvalues of X^T X: [6. 4.]  d^2: [6. 4.]
+X_1 = [[1.0, 1.0], [1.0, 1.0], [1.0, 1.0]]
+||X - X_1||_F^2 = 4.0  d_2^2 = 4.0
+smallest error found: 4.0  >= 4: True

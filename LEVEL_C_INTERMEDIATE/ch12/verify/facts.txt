@@ -1,0 +1,24 @@
+sklearn 1.9.1
+AdaBoostClassifier (estimator=None, *, n_estimators=50, learning_rate=1.0, random_state=None)
+AdaBoostRegressor (estimator=None, *, n_estimators=50, learning_rate=1.0, loss='linear', random_state=None)
+algorithm -> AdaBoostClassifier.__init__() got an unexpected keyword argument 'algorithm'
+default estimator_ DecisionTreeClassifier(max_depth=1) n_estimators 50 lr 1.0
+regressor default estimator_ DecisionTreeRegressor(max_depth=3)
+binary weight vs ln((1-e)/e) max diff 0.0
+decision range -1.563193266360185 1.6274462219068693
+decision = 2 sum a h / sum a  diff 0.0
+proba = 1/(1+exp(-d)) diff 1.1102230246251565e-16 max proba bound 0.8807970779778823
+proba range 0.17318891149801646 0.8358194963742638
+iris decision shape (150, 3) row sums max 1.1102230246251565e-16
+perfect stump: n estimators 1 weights [1. 0. 0. 0. 0.] errors [0. 1. 1. 1. 1.]
+worse than random -> BaseClassifier in AdaBoostClassifier ensemble is worse than random, en
+no sample_weight -> KNeighborsClassifier doesn't support sample_weight.
+lr 0.5 weights [1.23960431 1.11963431 0.71682759] from errors [1.23960431 1.11963431 0.71682759]
+feature_importances_ diff 0.0
+weighted median of (3,1,2) weights (.9,.7,.6): [2.]
+weighted median of (3,1,2) weights (1,.5,.5): [2.]
+regressor estimator weights [1.16372615 1.17811303 1.18205012] errors [0.23799088 0.23539165 0.23468378]
+beta check 0.0
+regressor loss options {'exponential', 'linear', 'square'}
+staged_predict last == predict True
+staged_score exists True True True

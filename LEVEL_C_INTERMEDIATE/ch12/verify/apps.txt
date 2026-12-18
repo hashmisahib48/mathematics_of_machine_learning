@@ -1,0 +1,53 @@
+cancer (569, 30) [212 357]
+  stump                  acc 0.8875 sd 0.0265
+  tree3                  acc 0.9367 sd 0.0326
+  logreg                 acc 0.9772 sd 0.0193
+  ada M=50 nu=1.0        acc 0.9753 sd 0.0212
+  ada M=50 nu=0.5        acc 0.9683 sd 0.0206
+  ada M=50 nu=0.1        acc 0.9543 sd 0.0274
+  ada M=200 nu=1.0       acc 0.9789 sd 0.0174
+  ada M=200 nu=0.5       acc 0.9718 sd 0.0162
+  ada M=200 nu=0.1       acc 0.9631 sd 0.0215
+  ada M=500 nu=1.0       acc 0.9771 sd 0.0178
+  ada M=500 nu=0.5       acc 0.9736 sd 0.0163
+  ada M=500 nu=0.1       acc 0.9701 sd 0.0194
+  split 426 143 first eps [0.07042254 0.11616162 0.16973913 0.23336027 0.2123152 ] alpha [2.58021683 2.02929176 1.58747722]
+   M=  1 train 0.0704 test 0.1119 bound 0.5117
+   M=  5 train 0.0329 test 0.0699 bound 0.1703
+   M= 10 train 0.0258 test 0.0559 bound 0.1020
+   M= 20 train 0.0070 test 0.0629 bound 0.0422
+   M= 50 train 0.0000 test 0.0559 bound 0.0067
+   M=100 train 0.0000 test 0.0699 bound 0.0005
+   M=200 train 0.0000 test 0.0559 bound 0.0000
+   M=500 train 0.0000 test 0.0420 bound 0.0000
+  first M with train error 0: 28 min test 0.03496503496503497 at 339
+  eps range rounds 50..500 0.2793053718620601 0.43579562980025116 mean 0.3490258907001171
+  top features [(np.str_('worst texture'), np.float64(0.118)), (np.str_('radius error'), np.float64(0.068)), (np.str_('worst smoothness'), np.float64(0.064)), (np.str_('fractal dimension error'), np.float64(0.061)), (np.str_('worst perimeter'), np.float64(0.061))]
+  distinct features used 27
+  exp loss = bound 1.1102230246251565e-16 min margin at 500 0.1496271511229411
+  proba range test 0.20917333765724824 0.7599570004453194
+digits
+  depth 1 M=100 acc 0.7974
+  depth 1 M=300 acc 0.8475
+  depth 2 M=100 acc 0.9010
+  depth 2 M=300 acc 0.9215
+  depth 3 M=100 acc 0.9460
+  depth 3 M=300 acc 0.9583
+  depth 5 M=100 acc 0.9711
+  depth 5 M=300 acc 0.9777
+  single tree depth 1 acc 0.1976
+  single tree depth 3 acc 0.4647
+  single tree depth 5 acc 0.6550
+  stumps nu=1 on all data: M 300 eps first [0.80189204 0.77827897 0.7479358 ] max eps 0.8487056263486135 alpha first [0.79906271 0.9415595  1.10959125] alpha min 0.47273961440675527 ln9 2.1972245773362196
+diabetes
+  ols                      R2 0.4839
+  tree3                    R2 0.3270
+  ada linear nu=1.0        R2 0.4131
+  ada linear nu=0.5        R2 0.4205
+  ada square nu=1.0        R2 0.4073
+  ada square nu=0.5        R2 0.4141
+  ada exponential nu=1.0   R2 0.4104
+  ada exponential nu=0.5   R2 0.4166
+  fitted on all: linear M 22 Lbar first [0.23799088 0.23539165 0.23468378] last 0.4483592796216457
+  fitted on all: square M 100 Lbar first [0.08893584 0.09974269 0.14441702] last 0.13678977428373043
+  fitted on all: exponential M 100 Lbar first [0.19977633 0.22628311 0.24751882] last 0.2595084900933188

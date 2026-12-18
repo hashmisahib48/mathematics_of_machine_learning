@@ -1,0 +1,73 @@
+==== P2-1 digits
+target 0
+[[ 0  0  5 13  9  1  0  0]
+ [ 0  0 13 15 10 15  5  0]
+ [ 0  3 15  2  0 11  8  0]
+ [ 0  4 12  0  0  8  8  0]
+ [ 0  5  8  0  0  9  8  0]
+ [ 0  4 11  0  1 12  7  0]
+ [ 0  2 14  5 10 12  0  0]
+ [ 0  0  6 13 10  0  0  0]]
+d [48.308 24.956  8.021  6.029  3.534  0.616  0.     0.   ] sum d2 3069.999999999999 sum x2 3070.0 rank 6
+zero columns [0 7] zero rows []
+k 1 tail 736.352 err 736.352 rel 0.2399 kept 0.7601 spec 24.956 storage 17
+k 2 tail 113.558 err 113.558 rel 0.037 kept 0.963 spec 8.021 storage 34
+k 3 tail 49.225 err 49.225 rel 0.016 kept 0.984 spec 6.029 storage 51
+k 4 tail 12.872 err 12.872 rel 0.0042 kept 0.9958 spec 3.534 storage 68
+k 5 tail 0.379 err 0.379 rel 0.0001 kept 0.9999 spec 0.616 storage 85
+column sums of squares [  0.  70. 980. 592. 382. 780. 266.   0.] top2 cols [2 5] err keep 2 cols 1309.999999999999
+all digits: d1..5 [567.01 542.25 504.63 426.12 353.34] k for 90% 21 share 0.9032 share k-1 0.8943
+PCA ratio check True lambda1 179.007 179.007
+zeros: n 178 mean share rank 2 0.9518 min 0.8099
+==== P2-2 iris
+flowers [24, 98, 50, 100] [0 1 1 2] [[1.9 0.2]
+ [3.  1.1]
+ [4.7 1.4]
+ [6.  2.5]]
+linear Gram [[ 3.65  5.92  9.21 11.9 ]
+ [ 5.92 10.21 15.64 20.75]
+ [ 9.21 15.64 24.05 31.7 ]
+ [11.9  20.75 31.7  42.25]]
+sq dist [[ 0.    2.02  9.28 22.1 ]
+ [ 2.02  0.    2.98 10.96]
+ [ 9.28  2.98  0.    2.9 ]
+ [22.1  10.96  2.9   0.  ]]
+RBF 0.5 [[1.     0.3642 0.0097 0.    ]
+ [0.3642 1.     0.2254 0.0042]
+ [0.0097 0.2254 1.     0.2346]
+ [0.     0.0042 0.2346 1.    ]] eig [0.5561 0.804  1.1838 1.456 ]
+feature dist^2 24-100 1.9999682257015383 input 22.099999999999998
+hard margin: diff [1.1 0.9] |diff|^2 2.0200000000000005 alpha 0.9901 w [1.0891 0.8911] b -3.2475 check 1.0 -0.9999999999999996 width 1.4212670403551897 1.4212670403551897
+SVC [[-0.9901  0.9901]] [[1.0891 0.8911]] [-3.2475]
+midpoint [2.45 0.65] f(mid) 4.440892098500626e-16
+gamma 0.1 min eig -1.665737304977004e-14 n > 1e-10*max 29 n<1e-10 121 max 95.332 trace 150.0
+gamma 1 min eig -7.022285234886539e-15 n > 1e-10*max 74 n<1e-10 76 max 47.884 trace 150.0
+gamma 10 min eig -7.331540187178207e-15 n > 1e-10*max 102 n<1e-10 48 max 31.787 trace 150.0
+distinct petal rows 102
+sigmoid default: gamma 0.25 neg eigs 2 min -0.0 max 150.0
+sigmoid std: neg 67 min -10.39
+==== P2-3 diabetes
+n 442 mean 152.13 mean ln 4.8813 geo 131.8 ln mean 5.0248 median 140.5 sd_n 77.006 se 3.663
+P(out) 0.3675 distinct 279.6 oob 162.4
+boot SE mean 3.642 median 5.069
+sigma2 5330.3 sigma 73.01 rho 0.068 Var bag10 sim 857.2 formula 857.7
+B 1 5330.3
+B 10 857.7
+B 100 410.4
+floor 360.7
+stump threshold 27.25 leaf values [-31.3573  52.6423] F0 [152.1335] n left/right [277 165]
+check leaf means -31.35731087769738 52.64227341286164 counts 277 165
+F1(bmi=30) [204.7758] F1(bmi=25) [120.7762]
+nu 1.0 train MSE M=1,2,10,200 [np.float64(4279.2), np.float64(4021.7), np.float64(3700.4), np.float64(3206.8)]
+nu 0.1 train MSE M=1,2,10,200 [np.float64(5616.2), np.float64(5362.1), np.float64(4336.3), np.float64(3603.7)]
+MSE of mean 5929.9
+written 9
+==== P2-3 (g) absolute loss
+init [140.5] median 140.5
+threshold 27.25 leaf values [-37.5  74.5] n [277 165]
+median residual left/right -37.5 74.5 mean sign left/right -0.343 0.5758
+train MAE F0 65.04 F1 53.58
+==== P2-2 (e) all setosa and versicolor
+support [44 98] [[1.9 0.4]
+ [3.  1.1]] dual [[-1.1765  1.1765]] sum 0.0
+margins of SVs [1. 1.] min margin all 1.0 w [[1.2941 0.8235]] b [-3.7882] width 1.3038

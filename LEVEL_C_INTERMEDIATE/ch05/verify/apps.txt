@@ -1,0 +1,54 @@
+digits n 1797
+                J      dist    it
+m                                
+Bis     1232363.9  151305.4   0.0
+KMeans  1182367.9  415107.0  19.4
+MB100   1212782.5   76070.0  47.0
+MB1024  1194761.1  381419.0  29.0
+bis seed 0 predict==labels True not nearest 150 polish J 1238977 -> 1165966 iter 14 ARI 0.548 -> 0.668
+bis seed 1 predict==labels True not nearest 124 polish J 1208821 -> 1171400 iter 5 ARI 0.544 -> 0.617
+bis seed 2 predict==labels True not nearest 104 polish J 1222568 -> 1165769 iter 15 ARI 0.569 -> 0.666
+wine km J mean 1279.0 min 1277.9 max 1282.5 ARI mean 0.894 min 0.846 max 0.915
+wine mb32 J mean 1293.1 min 1281.6 max 1333.0 ARI mean 0.851 min 0.700 max 0.913
+wine bi J mean 1339.8 min 1315.7 max 1350.1 ARI mean 0.644 min 0.620 max 0.706
+wine bil J mean 1339.8 min 1315.7 max 1350.1 ARI mean 0.644 min 0.620 max 0.706
+wine bis s0 sizes [51 62 65] 1315.7
+wine polished 1277.9 0.897 5
+macro n 202
+       growth    infl   unemp  tbilrate
+count  202.00  202.00  202.00    202.00
+mean     3.10    3.98    5.89      5.32
+std      3.52    3.25    1.46      2.80
+min     -8.28   -8.79    3.40      0.12
+25%      1.34    2.28    4.90      3.52
+50%      3.06    3.24    5.65      5.01
+75%      5.09    4.98    6.80      6.67
+max     15.43   14.62   10.70     15.33
+biggest_inertia 2 573.8 [ 48 154]
+biggest_inertia 3 490.9 [48 91 63]
+biggest_inertia 4 422.2 [26 22 91 63]
+    0 26 [1.57, 10.22, 6.27, 9.61] 1973.5 1990.5
+    1 22 [3.09, 4.63, 8.4, 7.74] 1975.0 1985.75
+    2 91 [4.54, 3.51, 4.91, 5.03] 1959.25 2008.25
+    3 63 [1.67, 1.86, 6.25, 3.13] 1959.5 2009.5
+largest_cluster 2 573.8 [ 48 154]
+largest_cluster 3 490.9 [48 91 63]
+largest_cluster 4 444.6 [48 33 58 63]
+    0 48 [2.26, 7.66, 7.25, 8.75] 1973.5 1990.5
+    1 33 [7.49, 2.75, 5.32, 4.37] 1959.25 2006.0
+    2 58 [2.86, 3.94, 4.68, 5.41] 1966.25 2008.25
+    3 63 [1.67, 1.86, 6.25, 3.13] 1959.5 2009.5
+macro seed 0 [422.2, 444.6]
+macro seed 1 [422.8, 445.2]
+macro seed 2 [422.0, 449.3]
+macro seed 3 [447.1, 444.6]
+macro seed 4 [447.3, 444.6]
+macro km4 407.7
+partial_fit seed 0 steps 18 J 1178793 ARI 0.601
+partial_fit seed 1 steps 18 J 1277080 ARI 0.499
+partial_fit seed 2 steps 18 J 1179214 ARI 0.581
+   growth   infl  unemp  tbilrate   n     from       to
+0    1.57  10.22   6.27      9.61  26  1973.50  1990.50
+1    3.09   4.63   8.40      7.74  22  1975.00  1985.75
+2    4.54   3.51   4.91      5.03  91  1959.25  2008.25
+3    1.67   1.86   6.25      3.13  63  1959.50  2009.50

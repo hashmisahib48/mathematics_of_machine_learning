@@ -1,0 +1,56 @@
+"""Every number of §3.1 and the worked examples of §3.4 (six iris flowers, petal length and width in cm)."""
+import numpy as np
+from sklearn.datasets import load_iris
+from sklearn.decomposition import PCA, IncrementalPCA, TruncatedSVD
+X, y = load_iris(return_X_y=True)
+FL = [25, 29, 70, 82, 115, 135]                 # flower numbers (1-based)
+A = X[np.array(FL) - 1][:, 2:4]; n = len(A)
+print('flowers', FL, 'species', y[np.array(FL) - 1]); print('length', A[:, 0], 'width', A[:, 1])
+mu = A.mean(0); Xc = A - mu; Sc = Xc.T @ Xc; S = Sc / (n - 1)
+print('mean', mu); print('centered', Xc.round(4).tolist())
+print('sums of squares/products', Sc.round(4).tolist()); print('S', S.round(4).tolist())
+tr, det = np.trace(S), np.linalg.det(S); disc = np.sqrt(tr ** 2 - 4 * det)
+l1, l2 = (tr + disc) / 2, (tr - disc) / 2
+print(f'trace {tr:.4f} det {det:.6f} disc {disc:.6f} lambda1 {l1:.6f} lambda2 {l2:.6f}')
+u = np.array([l1 - S[1, 1], S[0, 1]]); print('unnormalized v1', u.round(4), 'norm', np.linalg.norm(u).round(6))
+v1 = u / np.linalg.norm(u); v2 = np.array([-v1[1], v1[0]]); print('v1', v1.round(6), 'v2', v2.round(6))
+print('angle v1 deg', np.degrees(np.arctan2(v1[1], v1[0])).round(3))
+print('ratio', (l1 / tr).round(6), (l2 / tr).round(6))
+z1 = Xc @ v1; z2 = Xc @ v2; print('z1', z1.round(4)); print('z2', z2.round(4))
+print('var z1', z1.var(ddof=1).round(6), 'sum z1^2', (z1 ** 2).sum().round(6))
+print('sum z2^2 = error', (z2 ** 2).sum().round(6), '(n-1)l2', ((n - 1) * l2).round(6))
+k = 0; xh = mu + z1[k] * v1; print('flower', FL[k], 'reconstruction', xh.round(4), 'residual', (A[k] - xh).round(4), 'sq err', ((A[k] - xh) ** 2).sum().round(5))
+k = 5; xh = mu + z1[k] * v1; print('flower', FL[k], 'reconstruction', xh.round(4), 'residual', (A[k] - xh).round(4))
+print('whitened z1', (z1 / np.sqrt(l1)).round(4))
+p = PCA().fit(A); print('sklearn comps', p.components_.round(6).tolist(), 'ev', p.explained_variance_.round(6), 'ratio', p.explained_variance_ratio_.round(6), 'sv', p.singular_values_.round(6))
+print('sklearn z1', p.transform(A)[:, 0].round(4))
+# SVD route
+U, d, Vt = np.linalg.svd(Xc, full_matrices=False); print('singular values', d.round(6), 'd^2/(n-1)', (d ** 2 / (n - 1)).round(6))
+# ---- Example 3.4-2, two batches of three flowers
+a, b = A[:3], A[3:]; ma, mb = a.mean(0), b.mean(0)
+Sa = (a - ma).T @ (a - ma); Sb = (b - mb).T @ (b - mb)
+print('batch means', ma, mb); print('batch a centered', (a - ma).round(4).tolist()); print('batch b centered', (b - mb).round(4).tolist())
+print('Sa', Sa.round(4).tolist(), 'Sb', Sb.round(4).tolist())
+dm = ma - mb; c = len(a) * len(b) / n; corr = c * np.outer(dm, dm)
+print('d', dm.round(4), 'factor', c, 'correction', corr.round(4).tolist(), 'sum', (Sa + Sb + corr).round(4).tolist())
+print('merged mean', ((len(a) * ma + len(b) * mb) / n).round(4))
+# IPCA stacked matrix with all components kept (k = 2)
+Ua, da, Vta = np.linalg.svd(a - ma, full_matrices=False)
+M = np.vstack([da[:, None] * Vta, b - mb, np.sqrt(c) * (ma - mb)])
+print('da', da.round(6), 'stacked rows', M.shape, 'M^T M', (M.T @ M).round(4).tolist())
+dd = np.linalg.svd(M, compute_uv=False); print('stacked singular values', dd.round(6), 'squared /5', (dd ** 2 / 5).round(6))
+# k = 1 truncated
+M1 = np.vstack([da[:1, None] * Vta[:1], b - mb, np.sqrt(c) * (ma - mb)]); U1, s1, V1 = np.linalg.svd(M1, full_matrices=False)
+print('k=1 stacked: first sv', s1[0].round(6), 'lambda', (s1[0] ** 2 / 5).round(6), 'v', V1[0].round(6), 'M1^T M1', (M1.T @ M1).round(4).tolist())
+ip = IncrementalPCA(n_components=1); ip.partial_fit(a); ip.partial_fit(b)
+print('sklearn IPCA k=1', ip.components_.round(6), ip.explained_variance_.round(6), ip.explained_variance_ratio_.round(6))
+ip2 = IncrementalPCA(n_components=2); ip2.partial_fit(a); ip2.partial_fit(b); print('sklearn IPCA k=2', ip2.components_.round(6), ip2.explained_variance_.round(6))
+# ---- Example 3.4-3, truncated SVD without centering
+G = A.T @ A; print('X^T X', G.round(4).tolist(), 'check', (Sc + n * np.outer(mu, mu)).round(4).tolist())
+tg, dg = np.trace(G), np.linalg.det(G); dsg = np.sqrt(tg ** 2 - 4 * dg); g1, g2 = (tg + dsg) / 2, (tg - dsg) / 2
+print(f'trace {tg:.4f} det {dg:.6f} disc {dsg:.6f} eig {g1:.6f} {g2:.6f} sv {np.sqrt(g1):.6f} {np.sqrt(g2):.6f}')
+w = np.array([g1 - G[1, 1], G[0, 1]]); w = w / np.linalg.norm(w); print('w1', w.round(6), 'angle', np.degrees(np.arctan2(w[1], w[0])).round(3))
+print('mean direction', (mu / np.linalg.norm(mu)).round(6), 'angle', np.degrees(np.arctan2(mu[1], mu[0])).round(3))
+t = A @ w; print('t1 = X w1', t.round(4), 'var (divisor n)', t.var().round(6), 'total var (divisor n)', A.var(0).sum().round(6), 'ratio', (t.var() / A.var(0).sum()).round(6))
+ts = TruncatedSVD(n_components=1, algorithm='arpack').fit(A); print('sklearn TSVD', ts.components_.round(6), ts.singular_values_.round(6), ts.explained_variance_.round(6), ts.explained_variance_ratio_.round(6))
+print('PCA var (divisor n) of z1', z1.var().round(6), 'ratio', (z1.var() / A.var(0).sum()).round(6))

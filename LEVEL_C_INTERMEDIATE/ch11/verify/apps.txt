@@ -1,0 +1,38 @@
+--- breast cancer
+shape (569, 30) malignant 212
+tree     CV accuracy 0.9226
+bagging  CV accuracy 0.9648
+forest   CV accuracy 0.9613
+extra    CV accuracy 0.9737
+bagging  OOB accuracy 0.9578
+forest   OOB accuracy 0.9684
+extra    OOB accuracy 0.9631
+--- diabetes: decorrelation by max_features (40 training sets of 200, 100 test patients)
+m=10  sigma2   3392  rho 0.059  rho*sigma2   202  var(avg100) emp   233 pred   233  MSE one tree   6731  forest   3571
+m= 5  sigma2   3611  rho 0.048  rho*sigma2   172  var(avg100) emp   195 pred   207  MSE one tree   6949  forest   3533
+m= 3  sigma2   3759  rho 0.033  rho*sigma2   125  var(avg100) emp   163 pred   161  MSE one tree   7088  forest   3493
+m= 1  sigma2   4366  rho 0.014  rho*sigma2    61  var(avg100) emp   122 pred   104  MSE one tree   7605  forest   3361
+--- diabetes CV R2 by max_features
+max_features 1.0 R2 0.4174
+max_features 0.5 R2 0.4277
+max_features 0.3 R2 0.4433
+max_features 1 R2 0.4238
+--- diabetes: importance with two noise columns, 5 folds
+R2 train 0.923 test 0.437
+ 1 s5       MDI 0.307  perm 0.235  (rank 2)  distinct 184
+ 2 bmi      MDI 0.265  perm 0.247  (rank 1)  distinct 163
+ 3 bp       MDI 0.091  perm 0.034  (rank 3)  distinct 100
+ 4 s6       MDI 0.064  perm 0.013  (rank 4)  distinct 56
+ 5 noise_c  MDI 0.053  perm 0.001  (rank 10)  distinct 442
+ 6 age      MDI 0.051  perm 0.002  (rank 7)  distinct 58
+ 7 s3       MDI 0.047  perm 0.002  (rank 8)  distinct 63
+ 8 s2       MDI 0.046  perm 0.003  (rank 6)  distinct 302
+ 9 s1       MDI 0.038  perm 0.000  (rank 12)  distinct 141
+10 s4       MDI 0.019  perm 0.001  (rank 11)  distinct 66
+11 sex      MDI 0.010  perm 0.007  (rank 5)  distinct 2
+12 noise_b  MDI 0.009  perm 0.002  (rank 9)  distinct 2
+--- digits: random trees embedding
+embedded shape (1797, 2489) ones per row 100.0 nonzero fraction 0.0402
+logistic on pixels     CV accuracy 0.9672
+embedding + logistic   CV accuracy 0.9716
+random forest          CV accuracy 0.9761

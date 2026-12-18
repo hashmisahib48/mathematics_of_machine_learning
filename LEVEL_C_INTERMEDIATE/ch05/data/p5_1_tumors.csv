@@ -1,0 +1,7 @@
+row,radius,texture,concave,count / diagnosis
+center 1,-0.75,-0.48,-0.71,12
+center 2,1.1,0.28,0.88,8
+tumor 389,1.54,0.91,1.37,malignant
+tumor 120,-0.77,-1.97,-0.59,benign
+tumor 344,-0.69,-0.89,-0.42,benign
+tumor 213,0.94,1.46,0.44,malignant

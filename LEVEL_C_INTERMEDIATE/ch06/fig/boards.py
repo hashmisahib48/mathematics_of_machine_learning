@@ -1,0 +1,61 @@
+"""The slates in the sidebar of Chapter 6: the small steps of the derivations."""
+import sys, os
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, '..', 'lib'))
+from slate import hang
+x, mu = r'\mathbf{x}', r'\boldsymbol{\mu}'
+B = {
+ 'bMarg': [('h', 'From joint to mixture'),
+           ('t', 'The events $z_i=1,\\ldots,z_i=K$ exclude one another and one of them occurs, so the density of $\\mathbf{x}_i$ is the sum of the joint densities:'),
+           ('m', r'$p(' + x + r'_i)=\sum_{k}p(' + x + r'_i,z_i=k)$'),
+           ('t', 'which is Eq. 6.2-1. Bayes’ rule divides one term by the sum:'),
+           ('m', r'$P(z_i=k\,|\,' + x + r'_i)=\dfrac{p(' + x + r'_i,z_i=k)}{p(' + x + r'_i)}$')],
+ 'bJensen': [('h', 'Jensen for the logarithm'),
+             ('t', 'The logarithm is concave. For weights $q_k\\geq 0$ that add up to 1 and positive numbers $a_k$, Jensen’s inequality (§2.3) reads'),
+             ('m', r'$\ln\sum_k q_k a_k\ \geq\ \sum_k q_k\ln a_k$'),
+             ('t', 'Here $a_k=\\pi_k\\mathcal{N}_{ik}/q_{ik}$. Equality holds when all $a_k$ with $q_k>0$ are equal.')],
+ 'bGap': [('h', 'The size of the gap'),
+          ('t', 'By Eq. 6.2-5, $\\pi_k\\mathcal{N}_{ik}=p(\\mathbf{x}_i)\\,r_{ik}$ for every $k$, so'),
+          ('m', r'$\ln\dfrac{\pi_k\mathcal{N}_{ik}}{q_{ik}}=\ln p(' + x + r'_i)-\ln\dfrac{q_{ik}}{r_{ik}}$'),
+          ('t', 'Multiply by $q_{ik}$ and sum over $k$; the $q_{ik}$ add up to 1, so the first term gives $\\ln p(\\mathbf{x}_i)$. Summing over $i$ gives Eq. 6.2-7. The KL divergence is $\\geq 0$, and $=0$ only for $q_i=r_i$ (§2.3).')],
+ 'bQ': [('h', 'Splitting the bound'),
+        ('t', 'Write the logarithm of a quotient as a difference:'),
+        ('m', r'$\mathcal{L}(q,\theta)=Q(\theta)+H$'),
+        ('m', r'$H=-\sum_i\sum_k q_{ik}\ln q_{ik}$'),
+        ('t', 'With $q$ held fixed, the entropy $H$ does not depend on $\\theta$, so maximizing $\\mathcal{L}$ over $\\theta$ maximizes $Q$.')],
+ 'bWeights': [('h', 'The weights'),
+              ('t', 'With a Lagrange multiplier $\\lambda$ for $\\pi_1+\\cdots+\\pi_K=1$ (Level B, §2.8),'),
+              ('m', r'$\dfrac{\partial}{\partial\pi_k}\left[\sum_j N_j\ln\pi_j-\lambda\,(\sum_j\pi_j-1)\right]$'),
+              ('m', r'$=\dfrac{N_k}{\pi_k}-\lambda=0$'),
+              ('t', 'so $\\pi_k=N_k/\\lambda$. The weights add up to 1, and the $N_k$ add up to $n$ because each row of responsibilities adds up to 1; hence $\\lambda=n$.')],
+ 'bMean': [('h', 'The means'),
+           ('t', 'With $\\Lambda_k=\\Sigma_k^{-1}$, the terms of $Q$ that contain $\\boldsymbol{\\mu}_k$ are'),
+           ('m', r'$-\dfrac{1}{2}\sum_i r_{ik}(' + x + r'_i-' + mu + r'_k)^{\mathsf{T}}\Lambda_k(' + x + r'_i-' + mu + r'_k)$'),
+           ('t', 'Their gradient with respect to $\\boldsymbol{\\mu}_k$ is'),
+           ('m', r'$\Lambda_k\sum_i r_{ik}(' + x + r'_i-' + mu + r'_k)$'),
+           ('t', 'Setting it to zero and multiplying by $\\Sigma_k$ gives'),
+           ('m', r'$\sum_i r_{ik}' + x + r'_i=N_k' + mu + r'_k$')],
+ 'bCov': [('h', 'The covariances'),
+          ('t', 'Let $S_k$ be $N_k$ times the matrix of Eq. 6.2-12 (without $\\varepsilon I$). In terms of $\\Lambda_k$ the terms of $Q$ that contain $\\Sigma_k$ are'),
+          ('m', r'$\dfrac{N_k}{2}\ln|\Lambda_k|-\dfrac{1}{2}\mathrm{tr}(\Lambda_kS_k)$'),
+          ('t', 'since $\\mathbf{a}^{\\mathsf{T}}\\Lambda\\mathbf{a}=\\mathrm{tr}(\\Lambda\\mathbf{a}\\mathbf{a}^{\\mathsf{T}})$. With $\\partial\\ln|\\Lambda|/\\partial\\Lambda=\\Lambda^{-1}$ and $\\partial\\,\\mathrm{tr}(\\Lambda S)/\\partial\\Lambda=S$ for symmetric matrices:'),
+          ('m', r'$\dfrac{N_k}{2}\Lambda_k^{-1}-\dfrac{1}{2}S_k=0$')],
+ 'bTypes': [('h', 'Restricted covariances'),
+            ('t', 'Tied: one $\\Lambda$ in all $K$ terms of the covariance slate gives'),
+            ('m', r'$\dfrac{n}{2}\Lambda^{-1}-\dfrac{1}{2}\sum_k S_k=0$'),
+            ('t', 'since the $N_k$ add up to $n$. Diag: $\\ln|\\Lambda_k|$ and the trace split into $p$ one-dimensional terms, one for each feature $j$, each solved as for $p=1$. Spherical: $\\Lambda_k=I/\\sigma_k^2$ gives'),
+            ('m', r'$\dfrac{N_kp}{2}\ln\dfrac{1}{\sigma_k^2}-\dfrac{\mathrm{tr}\,S_k}{2\sigma_k^2}$'),
+            ('t', 'maximized at $\\sigma_k^2=\\mathrm{tr}\\,S_k/(N_kp)$, the mean of the diagonal variances.')],
+ 'bLogit': [('h', 'Equal weights and variances'),
+            ('t', 'For $K=2$, $\\pi_1=\\pi_2$ and $\\sigma_1^2=\\sigma_2^2=\\sigma^2$, the factors in front of the exponentials cancel in Eq. 6.2-5:'),
+            ('m', r'$r_{i2}=1\,/\,\left(1+\exp\,\dfrac{D_i}{2\sigma^2}\right)$'),
+            ('m', r'$D_i=(x_i-\mu_2)^2-(x_i-\mu_1)^2$'),
+            ('t', 'and $D_i$ equals $-2(\\mu_2-\\mu_1)(x_i-\\bar\\mu)$, $\\bar\\mu=(\\mu_1+\\mu_2)/2$. Here $(\\mu_2-\\mu_1)/\\sigma^2=6/4=1.5$ and $\\bar\\mu=5$.')],
+ 'bLSE': [('h', 'Logarithm of a sum'),
+          ('t', 'In 64 dimensions $\\ln\\mathcal{N}_{ik}$ can fall below $-745$, and $\\mathcal{N}_{ik}$ then rounds to 0 in double precision. With $a_k=\\ln\\pi_k+\\ln\\mathcal{N}_{ik}$ and $a^*=\\max_k a_k$,'),
+          ('m', r'$\ln\sum_k e^{a_k}=a^*+\ln\sum_k e^{a_k-a^*}$'),
+          ('t', 'and every exponent is $\\leq 0$, the largest is 0. Then $r_{ik}=e^{\\,a_k-\\ln p(\\mathbf{x}_i)}$.')],
+}
+if __name__ == '__main__':
+    os.makedirs(os.path.join(HERE, 'png'), exist_ok=True)
+    for k, v in B.items():
+        hang('H3', v, os.path.join(HERE, 'png', k + '.png')); print(k)

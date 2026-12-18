@@ -1,0 +1,6 @@
+,mean radius,mean texture,mean perimeter,mean smoothness,mean symmetry
+mean radius,1.0,0.324,0.998,0.171,0.148
+mean texture,0.324,1.0,0.33,-0.023,0.071
+mean perimeter,0.998,0.33,1.0,0.207,0.183
+mean smoothness,0.171,-0.023,0.207,1.0,0.558
+mean symmetry,0.148,0.071,0.183,0.558,1.0

@@ -1,0 +1,11 @@
+Perceptron                    CV 0.970 test 1.000
+SGDClassifier                 CV 0.962 test 1.000
+LogisticRegression            CV 0.970 test 1.000
+CategoricalNB                 CV 0.962 test 0.978
+LinearDiscriminantAnalysis    CV 0.970 test 1.000
+QuadraticDiscriminantAnalysis CV 0.970 test 1.000
+NearestCentroid               CV 0.963 test 0.978
+RadiusNeighborsClassifier     CV 0.955 test 1.000
+LinearRegression test R2 0.424  zeros  0  sum|w| 1.567
+Lasso            test R2 0.523  zeros  5  sum|w| 0.793
+ElasticNet       test R2 0.497  zeros  4  sum|w| 1.045

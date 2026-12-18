@@ -1,0 +1,11 @@
+single   r_c = 0.788   sizes [48, 1, 1, 1]
+complete r_c = 0.757   sizes [21, 18, 11, 1]
+average  r_c = 0.866   sizes [48, 1, 1, 1]
+ward     r_c = 0.494   sizes [21, 19, 10, 1]
+clusters at t = 7.5: 4
+   violent  murder  poverty  single  urban   n
+0    378.8     3.9     12.0    24.3   70.0  21
+1    504.3     6.5     16.6    27.7   61.2  19
+2   1348.9    24.2     18.4    48.0  100.0   1
+3    210.0     1.9     12.0    20.0   36.2  10
+alone: ['District of Columbia']

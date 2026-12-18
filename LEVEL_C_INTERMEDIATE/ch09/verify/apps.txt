@@ -1,0 +1,53 @@
+== tumors
+linear CV 0.9736
+rbf CV 0.9754
+poly CV 0.9069
+sigmoid CV 0.9543
+[[81.55 94.73 94.03 62.74]
+ [94.91 97.01 95.78 63.09]
+ [97.19 97.89 94.72 63.27]
+ [97.54 97.53 95.08 63.27]]
+best {'svc__C': 10, 'svc__gamma': 0.01} 97.89
+default nSV [60 59] gamma 0.03333333333333333
+best nSV [31 33]
+nu 0.05 SVs 94 frac 0.165 margin err 15 C_eq 10.6602 CV 0.9771
+nu 0.1 SVs 107 frac 0.188 margin err 29 C_eq 2.4256 CV 0.9806
+nu 0.2 SVs 140 frac 0.246 margin err 93 C_eq 0.5731 CV 0.9736
+nu 0.5 SVs 291 frac 0.511 margin err 278 C_eq 0.0520 CV 0.9403
+== calibration
+libsvm A -3.6454 B -0.2419 f* -0.0664 disagree 1 check sigmoid 0.12009924070555761
+  disagreeing f [0.02554625] [0.46288562]
+  rs 1 [-3.77688917] [-0.23508895]
+  rs 2 [-3.74167201] [-0.26450943]
+  rs 3 [-3.67810651] [-0.23638022]
+CCV a -3.7988 b 0.2479 f* 0.0652444899298315 disagree 1
+  CCV cv None n calibrated 1
+  CV brier 0.0198
+== digits
+gamma 0.00043160917894282736 0.00043160917894282736 nSV 747 (9, 747) df ovr (2, 10) ovo (2, 45)
+linear CV 0.9805
+rbf CV 0.9872
+poly CV 0.9883
+sigmoid CV 0.9004
+std rbf CV 0.9822
+C10 CV 0.9900
+== diabetes
+y range 25.0 346.0 sd 77.0
+lin R2 0.4839
+ SVR C 1 eps 0.1 R2 0.1651 nSV 440
+ SVR C 1 eps 10 R2 0.1749 nSV 404
+ SVR C 1 eps 30 R2 0.1715 nSV 330
+ SVR C 10 eps 0.1 R2 0.4699 nSV 442
+ SVR C 10 eps 10 R2 0.4657 nSV 381
+ SVR C 10 eps 30 R2 0.4404 nSV 278
+ SVR C 100 eps 0.1 R2 0.4455 nSV 441
+ SVR C 100 eps 10 R2 0.4497 nSV 367
+ SVR C 100 eps 30 R2 0.4298 nSV 257
+ SVR C 1000 eps 0.1 R2 0.3180 nSV 441
+ SVR C 1000 eps 10 R2 0.2972 nSV 367
+ SVR C 1000 eps 30 R2 0.2770 nSV 268
+ NuSVR nu 0.2 C 100 R2 0.4129 nSV 128 frac 0.290
+ NuSVR nu 0.5 C 100 R2 0.4326 nSV 271 frac 0.613
+ NuSVR nu 0.8 C 100 R2 0.4465 nSV 413 frac 0.934
+== engel
+n 235 income range 377.058368850099 4957.81302447901 food 242.32020192074 2032.67919020832

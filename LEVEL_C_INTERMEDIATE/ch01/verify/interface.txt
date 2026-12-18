@@ -1,0 +1,6 @@
+variance shares: [0.362 0.192] [0.343 0.167]
+Ward sizes: [58 56 64] predict? False True
+log densities: [-11.41 -14.46]
+scores of wine 60: [[-0.21  2.24  0.86]]
+out-of-bag accuracy: 0.978 P(wine 60): [[0.   0.97 0.03]]
+AdaBoost training accuracy after 1, 5, 50 rounds: [0.697, 0.944, 1.0]

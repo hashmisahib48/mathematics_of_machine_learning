@@ -1,0 +1,10 @@
+KRR linear       dual_coef_ 3e-12   predict 8e-13
+KRR rbf          dual_coef_ 1e-10   predict 3e-11
+KRR poly         dual_coef_ 8e-11   predict 3e-11
+KRR laplacian    dual_coef_ 8e-11   predict 1e-11
+KDE gaussian     log p  d=1 4e-15   d=2 5e-14
+KDE tophat       log p  d=1 9e-16   d=2 5e-14
+KDE epanechnikov log p  d=1 1e-15   d=2 1e-13
+KDE exponential  log p  d=1 3e-15   d=2 2e-14
+KDE linear       log p  d=1 1e-15   d=2 6e-14
+KDE cosine       log p  d=1 3e-15   d=2 1.0123

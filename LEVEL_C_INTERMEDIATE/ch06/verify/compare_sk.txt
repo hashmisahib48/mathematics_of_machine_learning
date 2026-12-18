@@ -1,0 +1,6 @@
+n_iter 8 8  lower_bound_ -2.274499 -2.274499  diff 7e-15
+same labels: True
+[0.498 0.502] [0.997 7.317] [0.666 2.97 ]
+n_iter 17 17  lower_bound_ -1.201475 -1.201475  diff 2e-15
+same labels: True
+weights_ [0.301 0.333 0.365]

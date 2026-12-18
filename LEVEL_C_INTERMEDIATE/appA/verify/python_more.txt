@@ -1,0 +1,6 @@
+Tree best 3 | RandomTree random None
+TypeError Tree.__init__() takes from 1 to 2 positional arguments
+seen: 5 False
+['left', 'right'] 4.0
+half 0.5 [-8.0, -4.0]
+0.8 0.8 [-3.125, -2.5]

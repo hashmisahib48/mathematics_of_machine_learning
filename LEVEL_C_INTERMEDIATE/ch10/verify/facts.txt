@@ -1,0 +1,46 @@
+sklearn 1.9.1 scipy 1.18.1
+KernelRidge (alpha=1, *, kernel='linear', gamma=None, degree=3, coef0=1, kernel_params=None)
+KernelDensity (*, bandwidth=1.0, algorithm='auto', kernel='gaussian', metric='euclidean', atol=0, rtol=0, breadth_first=True, leaf_size=40, metric_params=None)
+kernels KRR ['additive_chi2', 'chi2', 'cosine', 'laplacian', 'linear', 'poly', 'polynomial', 'rbf', 'sigmoid']
+kernels KDE ['gaussian', 'tophat', 'epanechnikov', 'exponential', 'linear', 'cosine']
+linear KRR vs Ridge(no int) alpha 0.1 coef diff 1.1368683772161603e-12 pred diff 8.526512829121202e-13
+linear KRR vs Ridge(no int) alpha 1.0 coef diff 3.410605131648481e-13 pred diff 8.526512829121202e-14
+rbf far prediction 0.0 ymean 152.13348416289594
+dual_coef = (y - f)/alpha 2.2453150450019166e-12
+gamma None = 1/p 0.0
+coef0 default 1 degree 3
+alpha=0 accepted: yes
+singular warns: ['Singular matrix in solving dual problem.']
+multi alpha dual shape (442, 2)
+sample_weight in fit True
+rule scott 100 1 0.398107 scaled data same: True formula 0.398107
+rule silverman 100 1 0.421685 scaled data same: True formula 0.421685
+rule scott 442 2 0.362323 scaled data same: True formula 0.362323
+rule silverman 442 2 0.362323 scaled data same: True formula 0.362323
+scipy factor 0.3981071705534972 scott n^-1/5 0.3981071705534972 scipy bw (std units) 1.0221561469998028 sd*factor 1.0221561469998026
+kernel gaussian integral 1.0 K(0)*h 0.398942
+kernel tophat integral 1.0 K(0)*h 0.5
+kernel epanechnikov integral 1.0 K(0)*h 0.75
+kernel exponential integral 1.0 K(0)*h 0.5
+kernel linear integral 1.0 K(0)*h 1.0
+kernel cosine integral 1.0 K(0)*h 0.785398
+tophat at dist=h [-inf]
+algorithm auto -> kd_tree
+tree type KDTree
+score = sum True
+sample not implemented for epanechnikov
+rtol 0.001 max rel err 0.0003319402840035118
+rtol 0.1 max rel err 0.04836636450795287
+bf True 0.04836636450795287
+bf False 0.015546852006840414
+atol 1e-6 max abs err 4.996648775804685e-07 min dens 2.3466868892582954e-07
+exact vs brute 1.0658141036401503e-13
+cosine d 1 integral 1.0
+cosine d 2 integral 0.3634
+cosine d 3 integral 1.0
+cosine d 4 integral nan
+digits h 1 max |error| of log density 958
+digits h 2 max |error| of log density 201
+digits h 4 max |error| of log density 23.1
+digits h 8 max |error| of log density 4.55e-09
+tophat: queries with no point within h: 1466 of which finite score 10 max such -34.662654630658295

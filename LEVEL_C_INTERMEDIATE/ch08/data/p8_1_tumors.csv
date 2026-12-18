@@ -1,0 +1,9 @@
+tumor,radius,concave,diagnosis
+0,1.89,2.3,malignant
+3,-0.28,2.18,malignant
+207,0.73,-0.08,malignant
+448,0.01,-0.28,benign
+5,-0.17,0.91,malignant
+19,-0.24,0.22,benign
+13,0.12,-0.04,malignant
+38,-0.26,-1.3,malignant

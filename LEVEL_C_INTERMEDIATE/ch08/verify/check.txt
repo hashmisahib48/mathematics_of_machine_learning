@@ -1,0 +1,8 @@
+8 points w [[0.75 0.75]] b [-2.]
+  same support_: True [2 3] [2 3]
+  max |dw|, |db|: 1.1e-13 4.0e-13
+iris w [[2.1829 2.2537]] b [-14.4149]
+  same support_: False [12 13] [12 12]
+  max |dw|, |db|: 2.7e-06 1.0e-05
+cancer s=1 epochs 1489 b 0.0406 max |dw| 2.8e-07
+cancer s=10 epochs 8408 b 0.0442 max |dw| 2.7e-06

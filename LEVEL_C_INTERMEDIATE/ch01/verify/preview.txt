@@ -1,0 +1,10 @@
+KMeans                  ARI 0.897
+AgglomerativeClustering ARI 0.790
+GaussianMixture         ARI 0.897
+linear SVM: support vectors 22 of 178
+two features, LogisticRegression 0.511
+two features, SVC                0.740
+DecisionTreeClassifier  5-fold CV 0.888
+BaggingClassifier       5-fold CV 0.928
+RandomForestClassifier  5-fold CV 0.983
+AdaBoostClassifier      5-fold CV 0.933

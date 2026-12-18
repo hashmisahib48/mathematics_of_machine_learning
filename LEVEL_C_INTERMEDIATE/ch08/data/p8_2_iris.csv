@@ -1,0 +1,6 @@
+flower,species,petal_length,petal_width
+0,setosa,1.4,0.2
+44,setosa,1.9,0.4
+50,versicolor,4.7,1.4
+98,versicolor,3.0,1.1
+100,virginica,6.0,2.5

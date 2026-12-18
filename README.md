@@ -4,6 +4,7 @@ Companion files for the Machine Learning Series by Mudassar Hussain Hashmi.
 
 * `LEVEL_A_BEGINNER`: Level A, Beginner (ISBN 9798142692863)
 * `LEVEL_B_ELEMENTARY`: Level B, Elementary
+* `LEVEL_C_INTERMEDIATE`: Level C, Intermediate
 
 Companion files for *Mathematics of Machine Learning Algorithms* (Level A of the Machine Learning series), by Mudassar Hussain Hashmi. ISBN 9798142692863.
 
@@ -31,3 +32,7 @@ python3 linreg.py
 ## Level B
 
 `LEVEL_B_ELEMENTARY` has the same layout, one folder per chapter (`ch01` to `ch10`), plus `appA` for the programs of Appendix A. Level B uses scikit-learn 1.9.1, NumPy 2.5.3, SciPy 1.18.1, statsmodels 0.15.0, Matplotlib 3.11.2 and pandas 3.0.5.
+
+## Level C
+
+`LEVEL_C_INTERMEDIATE` has the same layout, one folder per chapter (`ch01` to `ch12`), plus `appA` for the programs of Appendix A. It uses the same versions as Level B.

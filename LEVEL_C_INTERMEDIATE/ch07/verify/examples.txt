@@ -1,0 +1,63 @@
+Example 7.4-1, eps=1.5, min_samples=4
+1 N = [np.int64(1), np.int64(2), np.int64(3), np.int64(4)] n = 4
+2 N = [np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5)] n = 5
+3 N = [np.int64(1), np.int64(2), np.int64(3), np.int64(4)] n = 4
+4 N = [np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5)] n = 5
+5 N = [np.int64(2), np.int64(4), np.int64(5), np.int64(6)] n = 4
+6 N = [np.int64(5), np.int64(6), np.int64(7)] n = 3
+7 N = [np.int64(6), np.int64(7), np.int64(8), np.int64(10)] n = 4
+8 N = [np.int64(7), np.int64(8), np.int64(9), np.int64(10), np.int64(11)] n = 5
+9 N = [np.int64(8), np.int64(9), np.int64(10), np.int64(11)] n = 4
+10 N = [np.int64(7), np.int64(8), np.int64(9), np.int64(10), np.int64(11)] n = 5
+11 N = [np.int64(8), np.int64(9), np.int64(10), np.int64(11)] n = 4
+12 N = [np.int64(12)] n = 1
+labels [ 0  0  0  0  0  0  1  1  1  1  1 -1] core [ 1  2  3  4  5  7  8  9 10 11]
+order [ 7  8  9 10 11 12  1  2  3  4  5  6] labels [ 0  0  0  0  0 -1  1  1  1  1  1  0]
+distances 6 to 5 and 7: 1.0 1.0  12 to nearest: 2.0
+Example 7.4-2: 4-distances (point itself first)
+ d4 = [1.414 1.    1.414 1.414 1.414 2.    1.414 1.    1.414 1.414 1.414 2.236]
+ sorted [1.    1.    1.414 1.414 1.414 1.414 1.414 1.414 1.414 1.414 2.    2.236]
+ eps 0.9 labels [-1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1]
+ eps 1.2 labels [ 0  0 -1  0  0 -1  1  1  1  1 -1 -1]
+ eps 1.5 labels [ 0  0  0  0  0  0  1  1  1  1  1 -1]
+ eps 2.0 labels [0 0 0 0 0 0 0 0 0 0 0 0]
+ eps 2.3 labels [0 0 0 0 0 0 0 0 0 0 0 0]
+Example 7.4-3
+S
+ [[  -0.   -1.   -9.  -64.  -81. -100.]
+ [  -1.   -0.   -4.  -49.  -64.  -81.]
+ [  -9.   -4.   -0.  -25.  -36.  -49.]
+ [ -64.  -49.  -25.   -0.   -1.   -4.]
+ [ -81.  -64.  -36.   -1.   -0.   -1.]
+ [-100.  -81.  -49.   -4.   -1.   -0.]] 
+median -17.0  off-diagonal median -36.0
+R after 1
+ [[ -8.    4.   -4.  -31.5 -40.  -49.5]
+ [  1.5  -8.   -1.5 -24.  -31.5 -40. ]
+ [ -2.5   2.5  -6.5 -10.5 -16.  -22.5]
+ [-31.5 -24.  -12.   -8.    1.5  -1.5]
+ [-40.  -31.5 -17.5   0.   -8.    0. ]
+ [-49.5 -40.  -24.   -1.5   1.5  -8. ]] 
+A after 1
+ [[ 0.75 -2.75 -3.25 -4.   -2.5  -4.  ]
+ [-4.    3.25 -3.25 -4.   -2.5  -4.  ]
+ [-3.25 -2.    0.   -4.   -2.5  -4.  ]
+ [-3.25 -0.75 -3.25  0.   -3.25 -4.  ]
+ [-3.25 -0.75 -3.25 -4.    1.5  -4.  ]
+ [-3.25 -0.75 -3.25 -4.   -3.25  0.  ]] 
+r+a diag [-7.25 -4.75 -6.5  -8.   -6.5  -8.  ]
+ iter 2 evidence [-8.312 -1.875 -8.75  -9.375 -5.    -9.375]
+ iter 3 evidence [-7.375  3.891 -8.766 -7.922 -0.188 -7.922]
+ iter 4 evidence [-8.191  8.777 -9.887 -7.062  4.32  -7.062]
+ iter 5 evidence [-10.536  12.774 -11.17   -8.289   7.719  -8.289]
+own [2 5] [0 0 0 1 1 1] 18  sklearn [2 5] [0 0 0 1 1 1] 18
+ preference -2 exemplars [2 3 5] iter 60
+ preference -5 exemplars [2 5] iter 17
+ preference -17 exemplars [2 5] iter 18
+ preference -40 exemplars [2 5] iter 18
+ preference -100 exemplars [2 5] iter 21
+ preference -200 exemplars [3] iter 19
+12 points AP default: [ 2  6  9 12] median -5.0
+single-linkage check eps 0.3 1.0 84
+single-linkage check eps 0.5 1.0 22
+single-linkage check eps 0.8 1.0 5

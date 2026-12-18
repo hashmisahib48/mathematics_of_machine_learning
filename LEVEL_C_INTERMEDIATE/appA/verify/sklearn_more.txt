@@ -1,0 +1,5 @@
+[58 56 64] False
+stump predicts [0 1]
+stump predicts [0 2]
+OOB accuracy 0.978  top features 12 12
+AdaBoost accuracy after 1, 5, 50 rounds: [0.697, 0.944, 1.0]

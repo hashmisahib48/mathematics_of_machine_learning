@@ -1,0 +1,76 @@
+=== 6-1 Nile
+1 loglik -654.52 aic 1313.03 bic 1318.24 npar 2 means [919.4] sd [168.4] w [1.]
+2 loglik -650.16 aic 1310.33 bic 1323.35 npar 5 means [ 842.6 1136.8] sd [112.6  93.5] w [0.739 0.261]
+3 loglik -636.48 aic 1288.97 bic 1309.81 npar 8 means [ 456.   807.  1056.3] sd [  0.   77.8 128.6] w [0.01  0.525 0.465]
+given (rounded): w [0.739 0.261] mean [ 842.6 1136.8] sd [112.6  93.5]
+           0     1     2     3     4     5     6     7
+year    1871  1877  1888  1899  1913  1916  1950  1964
+volume  1120   813   799   774   456  1120   890  1170
+ flow 1120 r_high (rounded params) = 0.897  exact 0.895
+ flow 813 r_high (rounded params) = 0.001  exact 0.002
+ flow 799 r_high (rounded params) = 0.001  exact 0.001
+ flow 774 r_high (rounded params) = 0.0  exact 0.0
+ flow 456 r_high (rounded params) = 0.0  exact 0.0
+ flow 1120 r_high (rounded params) = 0.897  exact 0.895
+ flow 890 r_high (rounded params) = 0.014  exact 0.021
+ flow 1170 r_high (rounded params) = 0.965  exact 0.959
+ K=1 d=2 AIC=1313.03 BIC=1318.24
+ K=2 d=5 AIC=1310.33 BIC=1323.35
+ K=3 d=8 AIC=1288.97 BIC=1309.81
+ years with r_high>0.5 before 1899: 18 of 28  after: 7 of 72
+ period means 1097.8 850.0 sd 132.6 123.9
+ init at period means: means [ 842.6 1136.8] n_iter 73
+  rfd seed 0 -6.5016 [ 842.6 1136.8]
+  rfd seed 1 -6.4944 [793.6 979.4]
+  rfd seed 2 -6.5016 [ 842.6 1136.8]
+  rfd seed 3 -6.5016 [ 844.8 1141.3]
+  rfd seed 4 -6.5016 [ 844.8 1141.3]
+=== 6-2 breast cancer
+weights [0.604 0.396]
+means [[13.48  7.24]
+ [20.53 17.91]]
+cov [[[ 4.12  3.88]
+  [ 3.88 11.97]]
+
+ [[22.61 11.7 ]
+  [11.7  21.84]]]
+ARI 0.755 bic 6409.9
+ tumor (17.0, 10.0) det [np.float64(34.26), np.float64(356.91)] quad [3.044 2.895] logjoint [-5.631 -7.151] r2 0.18
+ tumor (20.0, 15.0) det [np.float64(34.26), np.float64(356.91)] quad [10.634  0.453] logjoint [-9.426 -5.929] r2 0.971
+  full [6644.4 6409.9 6438.1 6466.3 6319.2] argmin 5 ARI K=2 0.755
+  tied [6644.4 6518.5 6469.4 6488.5 6440.5] argmin 5 ARI K=2 0.401
+  diag [7188.7 6553.1 6496.2 6472.3 6471.9] argmin 5 ARI K=2 0.793
+  spherical [7235.3 6619.4 6525.8 6460.5 6452.8] argmin 5 ARI K=2 0.719
+ npar K=2 p 2 {'full': 11, 'tied': 8, 'diag': 9, 'spherical': 7}
+ npar K=2 p 30 {'full': 991, 'tied': 526, 'diag': 121, 'spherical': 63}
+ 30 feat reg 0.0 ARI 0.812 score 39.44
+ 30 feat reg 1e-06 ARI 0.818 score 39.05
+ 30 feat reg 0.001 ARI 0.773 score 17.27
+ 30 feat reg 0.1 ARI 0.687 score -23.0
+=== 6-3 digits 0, 3, 4 on two principal components
+ n 542 ratio [0.318 0.2  ]
+ weights [0.343 0.325 0.332] means [[-22.15, 8.47], [1.6, -19.66], [21.34, 10.51]]
+ ARI gmm 0.972 kmeans 0.972
+ bic [9205.3 8467.2 7958.3 7946.4 7945.6 7965.1] argmin 5
+ image 0 digit 0 z [ -0.03 -20.76] logjoint [-29.55  -5.9  -37.28] ln p -5.9 r [0. 1. 0.] exact r [0. 1. 0.]
+ image 210 digit 0 z [14.86 -6.05] logjoint [-30.98 -13.3  -11.99] ln p -11.751 r [0.    0.212 0.788] exact r [0.    0.213 0.787]
+ image 392 digit 4 z [17.43 -7.96] logjoint [-35.12 -13.01 -11.69] ln p -11.453 r [0.    0.211 0.789] exact r [0.    0.211 0.789]
+ image 5 digit 4 z [24.44 10.04] logjoint [-35.3  -38.07  -6.63] ln p -6.63 r [0. 0. 1.] exact r [0. 0. 1.]
+ uncertain (max r<0.9) 3
+  full ARI 0.972 bic 7958.3 npar 17
+  tied ARI 0.972 bic 8058.0 npar 11
+  diag ARI 0.962 bic 7987.2 npar 14
+  spherical ARI 0.962 bic 8008.6 npar 11
+ sample ok (6, 2) reconstructed pixel range -2.9 18.5
+=== added parts
+ 6-1f tied bic 1318.96 means [ 832.3 1115. ] sd 106.4 w [0.692 0.308]
+   r=0.5 at x = 1006.0
+ 6-1g init at period means n_iter 73 lower bound -6.5016  n_init10 lower bound -6.5016
+ 6-2f lowest density tumors [461 379 265   3 352] diag [0 0 0 0 0] [[36.04 26.25]
+ [13.24 25.24]
+ [32.49 16.59]
+ [14.91 25.75]
+ [33.13 27.56]] [-11.03 -10.78 -10.65 -10.06  -9.52]
+ 6-3f spherical vs kmeans ARI 0.989
+ 6-3g 10 PCs full ARI 0.994 bic 34131.6
+ 6-3g 10 PCs diag ARI 0.962 bic 35745.5

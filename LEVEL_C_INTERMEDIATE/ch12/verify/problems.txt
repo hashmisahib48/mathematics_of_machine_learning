@@ -1,0 +1,76 @@
+=== 12-1 wine
+(178, 13) [59 71 48]
+   (1, 'proline', np.float64(755.0), np.float64(0.3034), np.float64(1.5244)) leaf classes [1, 0]
+   (2, 'flavanoids', np.float64(1.575), np.float64(0.2252), np.float64(1.9287)) leaf classes [2, 1]
+   (3, 'flavanoids', np.float64(2.31), np.float64(0.2263), np.float64(1.9223)) leaf classes [2, 0]
+   (4, 'color_intensity', np.float64(3.82), np.float64(0.1811), np.float64(2.2023)) leaf classes [1, 0]
+   (5, 'hue', np.float64(0.895), np.float64(0.2135), np.float64(1.9969)) leaf classes [2, 1]
+  alpha by formula [1.5244447  1.92871118 1.92225461 2.20231843 1.99688938] binary formula [0.41564876 0.617782   0.61455372 0.75458562 0.6518711 ]
+  exp(alpha) [4.59259259 6.8806366  6.83635444] wrong share after update (K-1)/K 0.6666666666666666
+   round 1 share of wrong after update 0.6666666666666671
+   round 2 share of wrong after update 0.666666666666667
+   round 3 share of wrong after update 0.666666666666667
+  train acc after 1..5 rounds [np.float64(0.6966292134831461), np.float64(0.5898876404494382), np.float64(0.898876404494382), np.float64(0.8595505617977528), np.float64(0.9438202247191011)]
+  nu=1.0 test acc at 10,50,100,300: 0.9111 0.9556 0.9556 0.9556 max 0.9778 first at 29; M fitted 300
+  nu=0.5 test acc at 10,50,100,300: 0.9111 0.9556 0.9556 0.9556 max 0.9778 first at 22; M fitted 300
+  nu=0.1 test acc at 10,50,100,300: 0.8889 0.8889 0.9556 0.9556 max 0.9556 first at 73; M fitted 300
+  cv depth 1: 0.9441
+  cv depth 2: 0.9778
+  cv logistic: 0.9833
+  standardized: same predictions True same weights 0.0
+  top importances [('od280/od315_of_diluted_wines', np.float64(0.41)), ('malic_acid', np.float64(0.392)), ('flavanoids', np.float64(0.096))]
+  own vs sklearn alpha 8.881784197001252e-16 pred differ 0
+=== 12-2 fair
+  n 6366 share affairs 0.3224945020420987 2053
+  split 4774 1592
+   (1, 'rate_marriage', np.float64(3.5), np.float64(0.2855), np.float64(0.9173)) classic alpha 0.45865867536105653 leaf classes [1, 0]
+   (2, 'yrs_married', np.float64(4.25), np.float64(0.4171), np.float64(0.3345)) classic alpha 0.16724989695605966 leaf classes [0, 1]
+   (3, 'religious', np.float64(2.5), np.float64(0.3974), np.float64(0.4164)) classic alpha 0.20820525251849983 leaf classes [0, 0]
+   (4, 'yrs_married', np.float64(1.5), np.float64(0.4725), np.float64(0.1102)) classic alpha 0.05511571146948162 leaf classes [0, 1]
+   (5, 'religious', np.float64(2.5), np.float64(0.4324), np.float64(0.2722)) classic alpha 0.13609134893243352 leaf classes [1, 0]
+  bound after 1..5 [0.90330907 0.89082074 0.87185517 0.8705326  0.86253285] after 300 0.8143835232924063
+   M=1 train 0.2855 test 0.2802 bound 0.9033
+   M=5 train 0.2838 test 0.2795 bound 0.8625
+   M=20 train 0.2771 test 0.2758 bound 0.8343
+   M=50 train 0.2715 test 0.2682 bound 0.8220
+   M=100 train 0.2706 test 0.2695 bound 0.8167
+   M=300 train 0.2698 test 0.2732 bound 0.8144
+  majority test error 0.3222361809045226 min test 0.2650753768844221 at 62
+  eps rounds 100..300 range 0.49021594788764283 0.4997898025841098
+  ada: test err 0.2732 logloss 0.6200 brier 0.2142 proba range 0.225 0.610
+  logreg: test err 0.2776 logloss 0.5577 brier 0.1874 proba range 0.039 0.909
+  cv M=50 nu=1.0: 0.7276
+  cv M=50 nu=0.3: 0.7198
+  cv M=50 nu=0.1: 0.7077
+  cv M=200 nu=1.0: 0.7256
+  cv M=200 nu=0.3: 0.7256
+  cv M=200 nu=0.1: 0.7198
+   learner 1 error under new weights 0.4999999999999999
+   learner 2 error under new weights 0.49999999999999994
+   learner 3 error under new weights 0.4999999999999999
+=== 12-3 engel
+  n 235 income range 377.058368850099 4957.81302447901 food range 242.32020192074 2032.67919020832
+  learner 1 max error 1168.759338737325 at income 2551.66151377579 food 863.919851470995 Lbar 0.06912852216044463 alpha 2.6001538082733977 M 25
+   hh 1 income 420.2 food 255.8 h1 317.0 |e| 61.2 L lin 0.0523 sq 0.0027 exp 0.051
+   hh 51 income 730.1 food 522.7 h1 438.6 |e| 84.1 L lin 0.0719 sq 0.0052 exp 0.0694
+   hh 101 income 472.3 food 372.3 h1 317.0 |e| 55.3 L lin 0.0473 sq 0.0022 exp 0.0462
+   hh 151 income 1125.0 food 810.7 h1 708.3 |e| 102.4 L lin 0.0876 sq 0.0077 exp 0.0839
+   hh 201 income 608.5 food 444.6 h1 438.6 |e| 5.9 L lin 0.0051 sq 0.0 exp 0.005
+  beta 0.07426215520200909 alpha 2.6001538082733977
+   multiplier 1 0.0850874761776356
+   multiplier 51 0.08953238660507969
+   multiplier 101 0.08398648055067984
+   multiplier 151 0.09325447741139718
+   multiplier 201 0.07524531945442231
+  income 1000 five learners [708.3 603.8 623.3 674.5 734.3] [2.6002 2.523  1.3478 1.0501 1.6014]
+   sorted [603.8 623.3 674.5 708.3 734.3] cdf [2.523  3.8708 4.9209 7.5211 9.1225] half 4.561237403152047 median 674.5399263069663 staged 5 [674.53992631] mean 667.519372850164
+  ols          MAE 80.49 R2 0.8039
+  tree3        MAE 82.68 R2 0.8260
+  linear       MAE 82.67 R2 0.7927
+  square       MAE 86.71 R2 0.7645
+  exponential  MAE 80.68 R2 0.8097
+  fit all linear M 25 distinct predictions on grid 41
+  fit all square M 100 distinct predictions on grid 87
+  fit all exponential M 100 distinct predictions on grid 102
+  train MAE median 60.75234938116512 weighted mean 65.10618912353524
+  cv MAE median 82.52779901405304 weighted mean 79.06144768817033

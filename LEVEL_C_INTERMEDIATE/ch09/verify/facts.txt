@@ -1,0 +1,17 @@
+gamma scale 0.03333333333333333 0.03333333333333333
+raw gamma 2.2708694183418527e-06 2.2708694183418527e-06
+rbf max diff 2.3092638912203256e-14 classes [0 1] sign ok True
+poly max diff 8.704148513061227e-14 classes [0 1] sign ok True
+sigmoid max diff 2.3092638912203256e-14 classes [0 1] sign ok True
+dual_coef sign vs y True
+support order classes [0 0 0] [1 1 1] [60 59]
+xor [2 3 0 1] [[-0.125 -0.125  0.125  0.125]] [-0.] [ 6. -1.]
+linear xor [1 1 1 1]
+nu 0.05 SV frac 0.16520210896309315 margin err frac 0.028119507908611598 bounded frac 0.1595744680851064 C_eq 10.6602 SVC same True 8.787808525312357e-08
+nu 0.2 SV frac 0.2460456942003515 margin err frac 0.1634446397188049 bounded frac 0.6642857142857143 C_eq 0.5731 SVC same True 5.7630704652922304e-09
+nu 0.5 SV frac 0.5114235500878734 margin err frac 0.48857644991212656 bounded frac 0.9553264604810997 C_eq 0.0520 SVC same True 4.5722425845440284e-09
+nu 0.9: specified nu is infeasible 0.7451669595782073
+defaults {'C': 1.0, 'break_ties': False, 'cache_size': 200, 'class_weight': None, 'coef0': 0.0, 'decision_function_shape': 'ovr', 'degree': 3, 'gamma': 'scale', 'kernel': 'rbf', 'max_iter': -1, 'probability': 'deprecated', 'random_state': None, 'shrinking': True, 'tol': 0.001, 'verbose': False}
+['The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`']
+disagree 1 probA [-3.64538184] [-0.24191287]
+svr sign True [166.24020017] 367

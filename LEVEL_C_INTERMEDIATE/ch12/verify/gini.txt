@@ -1,0 +1,1 @@
+rounds where the Gini stump is worse than the best stump: 59 of 100; largest gap 0.1033550309856271 mean gap 0.024552643330101296

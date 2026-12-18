@@ -1,0 +1,12 @@
+total variance: 1202.1
+first ratios: [0.1489 0.1362 0.1179 0.0841]
+n_components=0.5: k = 5
+n_components=0.8: k = 13
+n_components=0.9: k = 21
+n_components=0.95: k = 29
+n_components='mle': k = 61
+k= 2  mse 13.421  Eq. 3.2-8 13.421
+k=10  mse  4.914  Eq. 3.2-8  4.914
+k=21  mse  1.817  Eq. 3.2-8  1.817
+k=29  mse  0.849  Eq. 3.2-8  0.849
+whitened variances: [1. 1.]

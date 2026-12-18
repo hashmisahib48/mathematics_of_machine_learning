@@ -1,0 +1,18 @@
+BaggingClassifier {'estimator': None, 'n_estimators': 10, 'max_samples': None, 'max_features': 1.0, 'bootstrap': True, 'bootstrap_features': False, 'oob_score': False}
+BaggingRegressor {'estimator': None, 'n_estimators': 10, 'max_samples': None, 'max_features': 1.0, 'bootstrap': True, 'bootstrap_features': False, 'oob_score': False}
+RandomForestClassifier {'n_estimators': 100, 'criterion': 'gini', 'max_depth': None, 'max_features': 'sqrt', 'bootstrap': True, 'oob_score': False, 'max_samples': None}
+RandomForestRegressor {'n_estimators': 100, 'criterion': 'squared_error', 'max_depth': None, 'max_features': 1.0, 'bootstrap': True, 'oob_score': False, 'max_samples': None}
+ExtraTreesClassifier {'n_estimators': 100, 'criterion': 'gini', 'max_depth': None, 'max_features': 'sqrt', 'bootstrap': False, 'oob_score': False, 'max_samples': None}
+ExtraTreesRegressor {'n_estimators': 100, 'criterion': 'squared_error', 'max_depth': None, 'max_features': 1.0, 'bootstrap': False, 'oob_score': False, 'max_samples': None}
+RandomTreesEmbedding {'n_estimators': 100, 'max_depth': 5, 'sparse_output': True}
+bagging and forest draw the same samples: True
+weighted vs duplicated rows identical trees: 50 of 50
+max_features_ sqrt(30) -> 5
+regressor tree max_features_ 10
+extra tree class ExtraTreeClassifier random False
+warning with 5 trees: ['Some inputs do not have OOB scores. This probably means too ']
+ET oob default: Out of bag estimation only available if bootstrap=True
+predict == argmax proba: True  disagreements with vote: 4
+fi check 0.0
+RTE ExtraTreeRegressor 1 (569, 196) 10.0 10.0 csr_matrix
+n_leaves per tree [np.int64(21), np.int64(24), np.int64(20), np.int64(20), np.int64(23), np.int64(16), np.int64(16), np.int64(18), np.int64(11), np.int64(27)]

@@ -1,0 +1,8 @@
+full             components 1.7e-15  scores 8.9e-15
+covariance_eigh  components 8.9e-16  scores 5.7e-15
+arpack           components 9.7e-16  scores 7.9e-15
+randomized       components 8.6e-16  scores 5.3e-15
+ipca components 2.0e-14
+ipca lambda_10 36.026 PCA 37.012
+tsvd components 5.7e-15
+tsvd ratio [0.0287 0.1489 0.1361 0.1177 0.0839]

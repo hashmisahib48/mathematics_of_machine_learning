@@ -1,0 +1,4 @@
+tumors 0.001 211 [212]
+diabetes 0.001 1529 1542
+tumors 1e-06 371 [378]
+diabetes 1e-06 2661 2694

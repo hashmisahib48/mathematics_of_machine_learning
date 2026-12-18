@@ -1,0 +1,6 @@
+single   h = [1.    2.    2.236 3.162]  [0 0 0 0 1]  r_c = 0.7677  True
+   t = 2: sklearn 4, fcluster 3
+complete h = [1.    2.    4.243 7.071]  [0 0 1 1 1]  r_c = 0.6147  True
+   t = 2: sklearn 4, fcluster 3
+average  h = [1.    2.    3.286 5.22 ]  [0 0 0 0 1]  r_c = 0.7812  True
+ward     h = [1.    2.    4.163 6.758]  [0 0 1 1 1]  r_c = 0.6172  True

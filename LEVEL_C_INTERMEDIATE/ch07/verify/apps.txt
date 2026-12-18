@@ -1,0 +1,84 @@
+== iris, standardized, min_samples = 8
+8-dist percentiles 50/80/90/95: [0.556 0.814 0.952 1.15 ]
+ eps 0.5 clusters 3 sizes [42 32 17] noise 59 core 45 ARI 0.444
+ eps 0.6 clusters 2 sizes [45 73] noise 32 core 88 ARI 0.447
+ eps 0.8 clusters 2 sizes [48 94] noise 8 core 118 ARI 0.534
+  crosstab
+ col_0  -1   0   1
+row_0            
+0       2  48   0
+1       1   0  49
+2       5   0  45
+ eps 1.0 clusters 2 sizes [49 98] noise 3 core 138 ARI 0.554
+ KMeans(3) ARI 0.62
+== wine, standardized
+ median s -24.96 min s -125.7
+ pref None k 14 iter 29 ARI 0.273 warn 0
+ pref -50 k 8 iter 22 ARI 0.391 warn 0
+ pref -100 k 5 iter 31 ARI 0.55 warn 0
+ pref -200 k 3 iter 30 ARI 0.622 warn 0
+ pref -300 k 3 iter 39 ARI 0.622 warn 0
+ pref -500 k 2 iter 35 ARI 0.389 warn 0
+ exemplars (1-based) [ 49  82 164] their classes [0 1 2] 
+ col_0   0   1   2
+row_0            
+0      49  10   0
+1       3  58  10
+2       2   0  46
+ KMeans(3) ARI 0.897
+ DBSCAN m 8 90% 1-NN..m-dist [2.01 2.44 3.42]
+  eps 2.0 k 3 noise 117 ARI 0.288
+  eps 2.5 k 2 noise 30 ARI 0.413
+  eps 3.0 k 1 noise 11 ARI -0.006
+ DBSCAN m 26 90% 1-NN..m-dist [2.65 3.12 4.04]
+  eps 2.0 k 0 noise 178 ARI 0.0
+  eps 2.5 k 1 noise 130 ARI 0.351
+  eps 3.0 k 2 noise 20 ARI 0.435
+== digits
+ median -2410.0 min -5935.0
+ pref None damp 0.5 k 103 iter 37 ARI 0.175 warn 0
+ pref -20000 damp 0.9 k 20 iter 55 ARI 0.58 warn 0
+ pref -50000 damp 0.5 k 10 iter 199 ARI 0.589 warn 0
+ pref -50000 damp 0.9 k 10 iter 51 ARI 0.649 warn 0
+ exemplar digits [1 3 6 0 7 5 8 4 2 9] sizes [ 83 185 177 191 196 175 281 168 165 176]
+col_0   0    1    2    3    4    5    6    7    8    9
+row_0                                                 
+0       0    0    1  175    0    0    0    2    0    0
+1      55    2    1    0    0    0   99    0   25    0
+2       1    3    0    2    3    0   24    0  136    8
+3       0  147    0    1   10    2    7    0    0   16
+4       4    0    0    0    7    1    8  161    0    0
+5       0    0    1    2    0  157    3    1    0   18
+6       0    0  174    1    0    1    3    1    0    1
+7       0    0    0    0  168    1    7    3    0    0
+8       6   21    0    2    2    6  128    0    4    5
+9      17   12    0    8    6    7    2    0    0  128
+ KMeans(10) ARI 0.666
+== macrodata
+ 8-dist percentiles 50/90/95 [0.83 1.92 2.34]
+ eps 1.5 clusters 1 noise 21 ['1973Q1', '1975Q1', '1978Q2', '1980Q1', '1980Q2', '1980Q4', '1981Q1', '1981Q2', '1981Q3', '1981Q4', '1982Q1', '1982Q2', '1982Q3', '1982Q4', '1983Q1', '1983Q2', '1986Q1', '2008Q4', '2009Q1', '2009Q2', '2009Q3']
+ eps 1.8 clusters 1 noise 13 ['1978Q2', '1980Q2', '1980Q4', '1981Q1', '1981Q2', '1981Q3', '1981Q4', '1982Q1', '1982Q2', '1982Q3', '1982Q4', '1986Q1', '2008Q4']
+ eps 2.0 clusters 1 noise 7 ['1980Q2', '1980Q4', '1981Q1', '1981Q3', '1981Q4', '1982Q1', '2008Q4']
+     growth   infl  unemp  tbill       q
+77    15.43   9.89    6.0   6.72  1978Q2
+85    -8.28   8.32    7.3   7.90  1980Q2
+87     7.33  11.64    7.4  14.75  1980Q4
+88     8.23   8.62    7.4  13.95  1981Q1
+89    -3.20  10.63    7.4  15.33  1981Q2
+90     4.83   8.22    7.4  14.58  1981Q3
+91    -5.01   4.26    8.2  11.33  1981Q4
+92    -6.62   2.53    8.8  12.95  1982Q1
+93     2.16  10.39    9.4  11.97  1982Q2
+94    -1.55   2.45    9.9   8.10  1982Q3
+95     0.32  -0.82   10.7   7.96  1982Q4
+108    3.83  -4.39    7.0   6.56  1986Q1
+199   -5.52  -8.79    6.9   0.12  2008Q4
+ means all
+ growth    3.10
+infl      3.98
+unemp     5.89
+tbill     5.32
+dtype: float64
+== ratio of nearest to 8th-nearest distance (point itself first), median
+  iris 0.473
+  wine 0.716

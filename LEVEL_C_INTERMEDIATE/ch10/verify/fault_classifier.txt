@@ -1,0 +1,6 @@
+1 exact 0.9878 sk default 0.4953 sk leaf 2000 0.9878 sk depth 0.4886 ball 0.2231
+2 exact 0.9878 sk default 0.7307 sk leaf 2000 0.9878 sk depth 0.7268 ball 0.5854
+3 exact 0.9872 sk default 0.9688 sk leaf 2000 0.9872 sk depth 0.9683 ball 0.9616
+4 exact 0.9872 sk default 0.9872 sk leaf 2000 0.9872 sk depth 0.9866 ball 0.9866
+6 exact 0.9883 sk default 0.9883 sk leaf 2000 0.9883 sk depth 0.9883 ball 0.9883
+8 exact 0.9861 sk default 0.9861 sk leaf 2000 0.9861 sk depth 0.9861 ball 0.9861

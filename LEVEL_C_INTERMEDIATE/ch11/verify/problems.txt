@@ -1,0 +1,77 @@
+=== 11-1 wine
+ wine  alcohol  flavanoids  color_intensity  proline  class
+    1    14.23        3.06             5.64   1065.0      0
+   41    13.56        3.29             6.13    795.0      0
+   61    12.33        1.09             3.27    680.0      1
+  101    12.08        2.17             3.30    710.0      1
+  131    12.86        1.25             4.10    630.0      2
+  171    12.20        0.49             5.50    510.0      2
+(a) P(oob) 0.3668  e^-1 0.3679  distinct 112.7  never oob B=10 0.01035
+    smallest B with P(never oob) < 0.001: 16
+(b) m = floor(sqrt(13)) = 3  P(feature available) 3/13 = 0.2308  P(neither of two) = 165/286 = 0.5769
+(c) B= 10 OOB acc 0.9551
+(c) B= 25 OOB acc 0.9831
+(c) B= 50 OOB acc 0.9831
+(c) B=100 OOB acc 0.9775
+(c) B=200 OOB acc 0.9775
+(c) B=500 OOB acc 0.9775
+(c) 10-fold CV 0.9833
+(d) [(1, 0.9888), (2, 0.9888), (3, 0.9775), (5, 0.9775), (8, 0.9775), (13, 0.9719)]
+(e) max diff 0.0  wines with p(true)<0.5: [np.int64(44), np.int64(62), np.int64(74), np.int64(84)] [0.414 0.427 0.298 0.266]
+(f) MDI top [('proline', np.float64(0.173)), ('color_intensity', np.float64(0.168)), ('flavanoids', np.float64(0.163)), ('od280/od315_of_diluted_wines', np.float64(0.138))]
+    perm top [('color_intensity', np.float64(0.107)), ('proline', np.float64(0.072)), ('alcohol', np.float64(0.042)), ('flavanoids', np.float64(0.034))] test acc 1.0
+=== 11-2 anes96
+ resp  popul  TVnews  selfLR  ClinLR  DoleLR  PID  age  educ  income  vote
+    1    0.0     7.0     7.0     1.0     6.0  6.0 36.0   3.0     1.0   1.0
+  101    0.0     7.0     4.0     3.0     5.0  0.0 84.0   6.0     7.0   0.0
+  301    1.0     7.0     5.0     3.0     4.0  5.0 73.0   5.0    15.0   1.0
+  501  640.0     7.0     6.0     2.0     6.0  6.0 40.0   3.0    18.0   1.0
+  701   50.0     5.0     5.0     3.0     6.0  3.0 44.0   3.0    21.0   1.0
+  901   23.0     1.0     6.0     1.0     6.0  6.0 46.0   4.0    24.0   1.0
+n 944 Dole 393 distinct {'popul': 99, 'TVnews': 8, 'selfLR': 7, 'ClinLR': 7, 'DoleLR': 7, 'PID': 7, 'age': 71, 'educ': 7, 'income': 24}
+(b) root [551 393] G 0.4860  PID<=2.5 left [467  21] right [ 84 372] G_L 0.0824 G_R 0.3006 split 0.1878 decrease 0.2982
+    sklearn best root split PID 3.5
+(c) acc 0.9036
+    PID     MDI 0.450 perm 0.2450
+    selfLR  MDI 0.171 perm 0.0260
+    ClinLR  MDI 0.119 perm 0.0262
+    DoleLR  MDI 0.060 perm 0.0041
+    popul   MDI 0.052 perm -0.0002
+    age     MDI 0.050 perm -0.0004
+    income  MDI 0.047 perm 0.0033
+    educ    MDI 0.026 perm 0.0002
+    TVnews  MDI 0.025 perm 0.0010
+(d) MDI of permuted popul 0.040 vs popul 0.047
+(e) bagging      OOB 0.8877
+(e) forest       OOB 0.9057
+(e) extra        OOB 0.9089
+(e) forest leaf5 OOB 0.9036
+(f) logistic CV 0.9089  forest CV 0.9121
+=== 11-3 engel
+ household  income  foodexp
+         1   420.2    255.8
+        51   730.1    522.7
+       101   472.3    372.3
+       138  4957.8   1827.2
+       181   748.6    429.0
+       235  1057.7    750.3
+income min 377.1 max 4957.8 second 2822.5 third 2551.7 P(threshold isolates max) 0.4661
+    threshold at u=0.3: 1751.3  left count 216
+(a) x0 1000 sigma2 7262.7 rho 0.596 -> B=10 4623.0 B=100 4359.0 limit 4329.7 ; emp var avg100 4245.0 ; B for 5%: 13.5
+(a) x0 2000 sigma2 26703.4 rho 0.429 -> B=10 12985.8 B=100 11614.0 limit 11461.6 ; emp var avg100 11543.4 ; B for 5%: 26.6
+(c,f) forest (bagging)  CV R2 0.7855  distinct predictions on grid 501
+(c,f) extra             CV R2 0.7440  distinct predictions on grid 1074
+(c,f) forest leaf10     CV R2 0.8114  distinct predictions on grid 218
+(c,f) extra leaf10      CV R2 0.3180  distinct predictions on grid 108
+(d) max_samples None B 20 OOB R2 0.7500
+(d) max_samples None B 100 OOB R2 0.7652
+(d) max_samples None B 500 OOB R2 0.7778
+(d) max_samples 0.5 B 20 OOB R2 0.7996
+(d) max_samples 0.5 B 100 OOB R2 0.8080
+(d) max_samples 0.5 B 500 OOB R2 0.8094
+(d) max_samples 0.2 B 20 OOB R2 0.8114
+(d) max_samples 0.2 B 100 OOB R2 0.8188
+(d) max_samples 0.2 B 500 OOB R2 0.8242
+(d) extra leaf10: share of single-leaf trees 0.66
+(f) forest CV R2 income 0.7855  log income 0.7852  max change of training predictions 14.1
+(f) extra  CV R2 income 0.7440  log income 0.7447  max change of training predictions 0
